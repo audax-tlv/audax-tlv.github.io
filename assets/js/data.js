@@ -103,7 +103,10 @@ window.SITE = {
       tag: 'הפקת אירועים · מסכי לד',
       about: 'אנימציה למסכי הלד של "יום הסידורים" לפצועי ופצועות צה"ל, אירוע של FIDF בהפקת Raindrop. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד שמתנגנים יחד בלופ חלק של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה, בלי שהטקסט מאבד חדות על הלד.',
       groups: [{ videos: [
-        { id: 'raindrop-1', title: 'שלושת המסכים' }
+        { id: 'raindrop-1', title: 'שלושת המסכים' },
+        { id: 'raindrop-2', title: 'המסך המרכזי עם הסרטון' },
+        { id: 'raindrop-3', title: 'מסך צד · FIDF' },
+        { id: 'raindrop-4', title: 'מסך צד · האגודה למען החייל' }
       ]}],
       photos: [{ src: 'raindrop-live', caption: 'המסכים באולם, לפני תחילת האירוע' }]
     },
@@ -147,7 +150,7 @@ window.SITE = {
   /* Animation: promo and brand films made fully with AI (section 03). Same card shape as spec.
      Order = right to left on screen. */
   anims: [
-    { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה · ביוזמתי', coverPos: 'center top',
+    { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה', coverPos: 'center top',
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
       groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] }
   ],

@@ -8,7 +8,7 @@ window.SITE_EN = {
     maison: { tag: 'Fragrance', about: 'Brand films for the perfume house Maison du Miel.' },
     nooshka: { tag: 'Boutique furniture studio', about: 'Films for Studio Nooshka, a boutique furniture studio: the launch of the Dual collection, from raw timber in the workshop to the finished piece at home, and a brand film for the studio.' },
     shani: { tag: 'Cosmetics & skin care', about: 'Videos for Shani Skin Care, a facial treatment and skin care clinic.' },
-    cover: { tag: 'Animated promo · self-initiated', about: 'An animated promo for the Cover app, which brings pensions, savings and insurance into one place. Made entirely with AI, voiceover included, on my own initiative and not commissioned by the brand.' },
+    cover: { tag: 'Animated promo', about: 'An animated promo for the Cover app, which brings pensions, savings and insurance into one place. Made entirely with AI, voiceover included, on my own initiative and not commissioned by the brand.' },
     raindrop: { tag: 'Event production · LED screens', about: 'Animation for the LED screens at "Yom HaSidurim", an FIDF event for wounded IDF soldiers, produced by Raindrop. An existing design came to life: a center screen and two side screens playing together in a seamless 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer, while the text stays sharp on the LED.', photos: ['The screens in the hall, before the event began'] },
     runi: { tag: 'Higher education', about: 'An ad for undergraduate studies at Reichman University.' },
     sacara: { tag: 'Fragrance', about: 'A series of product videos for SACARA fragrances.' },
@@ -26,6 +26,9 @@ window.SITE_EN = {
   videos: {
     'runi-1': 'Undergraduate Studies',
     'raindrop-1': 'All three screens',
+    'raindrop-2': 'Center screen with the film',
+    'raindrop-3': 'Side screen · FIDF',
+    'raindrop-4': 'Side screen · Association for the Wellbeing of Israel's Soldiers',
     'snips-1': 'The Wedding',
     'snips-2': 'The Office',
     'snips-3': 'Big Stories',
