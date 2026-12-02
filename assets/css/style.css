@@ -159,7 +159,8 @@ p { margin: 0; }
   animation: marquee 40s linear infinite;
 }
 .marquee-track li { flex: 0 0 auto; }
-.marquee-track .logo { opacity: .7; transition: opacity .3s; }
+/* Strip logos are trimmed files with their own size (see STRIP in main.js) */
+.marquee-track .logo { width: var(--w); height: var(--h); opacity: .7; transition: opacity .3s; }
 .marquee-track .logo:hover { opacity: 1; }
 .marquee:hover .marquee-track, .marquee.paused .marquee-track { animation-play-state: paused; }
 .logos-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
@@ -354,7 +355,7 @@ p { margin: 0; }
   .about-photo { max-width: 420px; }
   .video-grid, .video-grid--few { grid-template-columns: repeat(2, 1fr); }
   .marquee-track { gap: 48px; animation-duration: 30s; }
-  .marquee-track .logo { height: 36px; }
+  .marquee-track .logo { width: calc(var(--w) * .75); height: calc(var(--h) * .75); }
   @keyframes marquee {
     from { transform: translateX(calc(-25% - 12px)); }
     to { transform: translateX(0); }

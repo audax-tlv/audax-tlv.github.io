@@ -39,7 +39,14 @@
   /* Client logos: white on transparent, all on the same 1772x424 canvas */
   var LOGOS = {
     snips: 'Snips', particle: 'Particle', maison: 'Maison du Miel', sacara: 'SACARA',
-    nooshka: 'Studio Nooshka', deel: 'Deel', legeneral: 'Le Général', shani: 'Shani Skin Care'
+    nooshka: 'Studio Nooshka', deel: 'Deel', legeneral: 'Le Général', shani: 'Shani Skin Care',
+    adarena: 'AdArena', raindrop: 'Raindrop Production', inbal: 'ענבל'
+  };
+  /* Logo strip: files in media/logos/strip are trimmed to the artwork, and each gets
+     its own display size [width, height] so all look about equally big (tools/strip-logos.py) */
+  var STRIP = {
+    snips: [120, 43], particle: [205, 19], maison: [190, 24], nooshka: [95, 50],
+    shani: [183, 46], legeneral: [174, 31], adarena: [141, 37], raindrop: [130, 40], inbal: [128, 36]
   };
 
   function el(tag, attrs, children) {
@@ -138,10 +145,13 @@
   function buildLogos() {
     var track = $('#logos');
     /* SACARA and Deel removed from the strip (Barak, 2.12.2026); they stay as client cards */
-    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral'];
+    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral', 'adarena', 'raindrop', 'inbal'];
     for (var copy = 0; copy < 4; copy++) {
       keys.forEach(function (k) {
-        var img = logoImg(k);
+        var sz = STRIP[k];
+        var img = el('img', { src: R + 'media/logos/strip/' + k + '.png?v=' + S.version, alt: LOGOS[k], class: 'logo', width: sz[0], height: sz[1] });
+        img.style.setProperty('--w', sz[0] + 'px');
+        img.style.setProperty('--h', sz[1] + 'px');
         img.loading = 'eager';   // lazy images far outside the strip's view may never load
         if (copy) img.alt = '';
         track.appendChild(el('li', copy ? { 'aria-hidden': 'true' } : null, [img]));
