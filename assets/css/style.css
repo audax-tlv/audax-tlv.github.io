@@ -7,6 +7,8 @@
   --muted: #9a958c;
   --line: rgba(241, 238, 232, 0.12);
   --accent: #e9dcc0;
+  /* Signal yellow (Barak, 2.12.2026): only in small details, never on large areas or body text */
+  --gold: #FFC93C;
   --radius: 6px;
   --gutter: clamp(16px, 4vw, 48px);
   --header-h: 68px;
@@ -464,3 +466,17 @@ html[data-a11y-motion] .reveal { opacity: 1; transform: none; }
 [dir="ltr"] .scroll-progress span { transform-origin: left center; }
 [dir="ltr"] .a11y-btn, [dir="ltr"] .a11y-panel { left: auto; right: 20px; }
 [dir="ltr"] .a11y-panel { direction: ltr; }
+
+/* ---------- Signal yellow #FFC93C in small details (2.12.2026) ---------- */
+:focus-visible { outline-color: var(--gold); }
+.scroll-progress span { background: var(--gold); }
+.nav a.active::after { background: var(--gold); height: 2px; }
+.section-head .eyebrow, .about-text .eyebrow { color: var(--gold); }
+.process li::before { color: var(--gold); }
+.about-text .about-quote { border-inline-start-color: var(--gold); }
+.btn:hover { background: var(--gold); border-color: var(--gold); color: var(--bg); }
+.btn-ghost:hover { background: transparent; border-color: var(--gold); color: var(--gold); }
+.card:hover .play-badge, .card:focus-visible .play-badge, .vcard:hover .play-badge { background: var(--gold); border-color: var(--gold); }
+.card:hover .play-badge svg, .card:focus-visible .play-badge svg, .vcard:hover .play-badge svg { fill: var(--bg); }
+.carousel-btn:hover:not(:disabled) { border-color: var(--gold); }
+.carousel-btn:hover:not(:disabled) svg { stroke: var(--gold); }

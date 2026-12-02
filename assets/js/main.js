@@ -137,7 +137,8 @@
      copies after the first are hidden from screen readers. */
   function buildLogos() {
     var track = $('#logos');
-    var keys = ['snips', 'particle', 'maison', 'sacara', 'nooshka', 'shani', 'deel', 'legeneral'];
+    /* SACARA and Deel removed from the strip (Barak, 2.12.2026); they stay as client cards */
+    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral'];
     for (var copy = 0; copy < 4; copy++) {
       keys.forEach(function (k) {
         var img = logoImg(k);
