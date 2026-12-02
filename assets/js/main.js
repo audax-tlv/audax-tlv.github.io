@@ -23,10 +23,11 @@
   /* English texts live in data.en.js as overrides keyed by id, so order and videos stay in one place */
   var L = EN && window.SITE_EN;
   if (L) {
-    S.clients.concat(S.spec).forEach(function (p) {
+    S.clients.concat(S.spec, S.anims || []).forEach(function (p) {
       var o = L.projects[p.id] || {};
       if (o.tag) p.tag = o.tag;
       if (o.about) p.about = o.about;
+      if (o.photos && p.photos) p.photos.forEach(function (ph, i) { if (o.photos[i]) ph.caption = o.photos[i]; });
       p.groups.forEach(function (g) {
         if (g.title && L.groups[g.title]) g.title = L.groups[g.title];
         g.videos.forEach(function (v) { if (L.videos[v.id]) v.title = L.videos[v.id]; });
@@ -34,20 +35,30 @@
     });
     S.films.forEach(function (f) { var o = L.films[f.id]; if (o) { f.title = o.title; f.tag = o.tag; } });
     S.process = L.process;
+    if (L.adarenaNote) S.adarenaNote = L.adarenaNote;
   }
 
   /* Client logos: white on transparent, all on the same 1772x424 canvas */
   var LOGOS = {
     snips: 'Snips', particle: 'Particle', maison: 'Maison du Miel', sacara: 'SACARA',
     nooshka: 'Studio Nooshka', deel: 'Deel', legeneral: 'Le Général', shani: 'Shani Skin Care',
-    adarena: 'AdArena', raindrop: 'Raindrop Production', inbal: 'ענבל'
+    adarena: 'AdArena', raindrop: 'Raindrop Production', inbal: 'ענבל', runi: 'Reichman University'
   };
   /* Logo strip: files in media/logos/strip are trimmed to the artwork, and each gets
      its own display size [width, height] so all look about equally big (tools/strip-logos.py) */
   var STRIP = {
     snips: [120, 43], particle: [205, 19], maison: [190, 24], nooshka: [95, 50],
-    shani: [183, 46], legeneral: [174, 31], adarena: [141, 37], raindrop: [130, 40], inbal: [128, 36]
+    shani: [183, 46], legeneral: [174, 31], adarena: [141, 37], raindrop: [130, 40], inbal: [128, 36],
+    sacara: [190, 29], deel: [114, 40], runi: [103, 62]
   };
+  /* Trimmed logo with its balanced size; used by the strip and the client cards */
+  function stripImg(key) {
+    var sz = STRIP[key];
+    var img = el('img', { src: R + 'media/logos/strip/' + key + '.png?v=' + S.version, alt: LOGOS[key], class: 'logo', width: sz[0], height: sz[1] });
+    img.style.setProperty('--w', sz[0] + 'px');
+    img.style.setProperty('--h', sz[1] + 'px');
+    return img;
+  }
 
   function el(tag, attrs, children) {
     var n = document.createElement(tag);
@@ -73,7 +84,7 @@
 
   /* Lookup: video id -> { brand, title } */
   var TITLES = {};
-  S.clients.concat(S.spec).forEach(function (p) {
+  S.clients.concat(S.spec, S.anims || []).forEach(function (p) {
     allVideos(p).forEach(function (v) { TITLES[v.id] = { brand: p.name, title: p.name === v.title ? '' : v.title }; });
   });
   S.films.forEach(function (f) { TITLES[f.id] = { brand: '', title: f.title }; });
@@ -145,13 +156,10 @@
   function buildLogos() {
     var track = $('#logos');
     /* SACARA and Deel removed from the strip (Barak, 2.12.2026); they stay as client cards */
-    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral', 'adarena', 'raindrop', 'inbal'];
+    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral', 'adarena', 'raindrop', 'inbal', 'runi'];
     for (var copy = 0; copy < 4; copy++) {
       keys.forEach(function (k) {
-        var sz = STRIP[k];
-        var img = el('img', { src: R + 'media/logos/strip/' + k + '.png?v=' + S.version, alt: LOGOS[k], class: 'logo', width: sz[0], height: sz[1] });
-        img.style.setProperty('--w', sz[0] + 'px');
-        img.style.setProperty('--h', sz[1] + 'px');
+        var img = stripImg(k);
         img.loading = 'eager';   // lazy images far outside the strip's view may never load
         if (copy) img.alt = '';
         track.appendChild(el('li', copy ? { 'aria-hidden': 'true' } : null, [img]));
@@ -181,9 +189,17 @@
       media.innerHTML = '';
       media.appendChild(el('img', { src: poster(p.coverImage), alt: '', loading: 'lazy' }));
     }
-    var name = p.logo ? logoImg(p.logo) : el('span', { class: 'card-name', text: p.name });
+    /* p.coverPos (optional): which part of the cover image shows when the card crops it, e.g. 'center bottom' */
+    if (p.coverPos) media.querySelectorAll('img').forEach(function (i) { i.style.objectPosition = p.coverPos; });
+    var name = p.logo ? stripImg(p.logo) : el('span', { class: 'card-name', text: p.name });
+    if (p.logo) {
+      name.loading = 'lazy';
+      /* Bold, compact logos read bigger on the cards: shrink them a little */
+      var CARD_FIX = { snips: .93, deel: .82, nooshka: .95, legeneral: .9, sacara: .86 };
+      if (CARD_FIX[p.logo]) name.style.setProperty('--k', CARD_FIX[p.logo]);
+    }
     return el('button', {
-      class: 'card reveal' + (p.span ? ' card--span' : ''), 'aria-label': p.name + ', ' + plural(vids.length),
+      class: 'card reveal' + (p.span ? ' card--span' : '') + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + plural(vids.length),
       onclick: function () { go('c', p.id); }
     }, [
       media,
@@ -197,9 +213,10 @@
     var vids = allVideos(p);
     return el('button', {
       class: 'card reveal', 'aria-label': p.name + ', ' + p.tag,
-      onclick: function () { vids.length > 1 ? go('s', p.id) : openPlayer(vids[0].id); }
+      /* A page of its own when there are several videos or an explanation (about) to show */
+      onclick: function () { vids.length > 1 || p.about ? go('s', p.id) : openPlayer(vids[0].id); }
     }, [
-      el('div', { class: 'card-media' }, [el('img', { src: poster(vids[0].id), alt: '', loading: 'lazy' })]),
+      el('div', { class: 'card-media' }, [el('img', { src: poster(vids[0].id), alt: '', loading: 'lazy', style: p.coverPos ? 'object-position:' + p.coverPos : null })]),
       el('span', { class: 'play-badge', html: PLAY_SVG }),
       el('div', { class: 'card-body' }, [
         el('span', { class: 'card-name', text: p.name }),
@@ -229,6 +246,7 @@
       if (p.wide) { card.classList.add('card--wide'); $('#specFeature').appendChild(card); }
       else $('#specGrid').appendChild(card);
     });
+    (S.anims || []).forEach(function (p) { $('#animGrid').appendChild(specCard(p)); });
     S.films.forEach(function (f) { $('#filmGrid').appendChild(filmCard(f)); });
     S.process.forEach(function (s) {
       $('#processList').appendChild(el('li', { class: 'reveal' }, [el('h3', { text: s.title }), el('p', { text: s.text })]));
@@ -247,7 +265,7 @@
   }
   function route() {
     var m = location.hash.match(/^#\/(c|s)\/([\w-]+)$/);
-    var list = m && (m[1] === 'c' ? S.clients : S.spec);
+    var list = m && (m[1] === 'c' ? S.clients : S.spec.concat(S.anims || []));
     var p = list && list.filter(function (x) { return x.id === m[2]; })[0];
     if (p) showProject(p); else hideProject();
   }
@@ -257,7 +275,7 @@
     if (p.logo) $('#projectLogo').appendChild(logoImg(p.logo));
     $('#projectTag').textContent = p.tag;
     $('#projectTitle').textContent = p.name;
-    $('#projectAbout').textContent = p.about || '';
+    $('#projectAbout').textContent = (p.about || '') + (p.adarena ? ' *' : '');
     var groups = $('#projectGroups'); groups.innerHTML = '';
     p.groups.forEach(function (g) {
       var grid = el('div', { class: 'video-grid' + (g.videos.length < 4 ? ' video-grid--few' : '') });
@@ -275,6 +293,14 @@
       });
       groups.appendChild(el('section', { class: 'group' }, [g.title ? el('h3', { class: 'group-title', text: g.title }) : null, grid]));
     });
+    /* p.photos (optional): stills such as the work seen live, shown under the videos */
+    (p.photos || []).forEach(function (ph) {
+      groups.appendChild(el('figure', { class: 'project-photo' }, [
+        el('img', { src: R + 'media/photos/' + ph.src + '.webp?v=' + S.version, alt: ph.caption, loading: 'lazy' }),
+        el('figcaption', { text: ph.caption })
+      ]));
+    });
+    if (p.adarena) groups.appendChild(el('p', { class: 'project-note', text: '* ' + S.adarenaNote }));
     project.hidden = false;
     project.scrollTop = 0;
     document.body.classList.add('locked');

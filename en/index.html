@@ -16,17 +16,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css?v=32">
+  <link rel="stylesheet" href="../assets/css/style.css?v=33">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
 
   <header class="site-header" id="top">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#top"><img src="../media/logos/audax.png?v=32" alt="AUDAX, back to top" width="720" height="168"></a>
+      <a class="wordmark" href="#top"><img src="../media/logos/audax.png?v=33" alt="AUDAX, back to top" width="720" height="168"></a>
       <nav class="nav" id="nav" aria-label="Main">
         <a href="#about">About</a>
         <a href="#clients">Clients</a>
+        <a href="#anim">Animations</a>
         <a href="#spec">Spec ads</a>
         <a href="#films">Short films</a>
         <a href="#process">Process</a>
@@ -67,7 +68,7 @@
     <section class="section bg-gray" id="about" aria-labelledby="about-h">
       <div class="wrap about">
         <div class="about-photo reveal">
-          <img src="../media/about/barak.webp?v=32" alt="Barak Avner" width="900" height="1200" loading="lazy">
+          <img src="../media/about/barak.webp?v=33" alt="Barak Avner" width="900" height="1200" loading="lazy">
         </div>
         <div class="about-text reveal">
           <p class="eyebrow">01 · About</p>
@@ -92,11 +93,27 @@
       </div>
     </section>
 
-    <!-- SPEC -->
-    <section class="section bg-gray" id="spec" aria-labelledby="spec-h">
+    <!-- ANIMATION -->
+    <section class="section bg-gray" id="anim" aria-labelledby="anim-h">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">03</p>
+          <h2 id="anim-h">Animations</h2>
+          <p class="section-sub">Animated videos for services and products.</p>
+        </header>
+        <div class="carousel-nav" data-carousel="animGrid">
+          <button class="carousel-btn" data-dir="prev" aria-label="Previous videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="carousel-btn" data-dir="next" aria-label="Next videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="spec-grid carousel" id="animGrid" tabindex="0" aria-label="Animations, scroll sideways"></div>
+      </div>
+    </section>
+
+    <!-- SPEC -->
+    <section class="section bg-black" id="spec" aria-labelledby="spec-h">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">04</p>
           <h2 id="spec-h">Spec ads</h2>
           <p class="section-sub">Ads I created on my own initiative to explore styles and products. They were not commissioned by the brands.</p>
         </header>
@@ -110,10 +127,10 @@
     </section>
 
     <!-- FILMS -->
-    <section class="section bg-black" id="films" aria-labelledby="films-h">
+    <section class="section bg-gray" id="films" aria-labelledby="films-h">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">04</p>
+          <p class="eyebrow">05</p>
           <h2 id="films-h">Short films</h2>
           <p class="section-sub">Stories and personal work.</p>
         </header>
@@ -126,10 +143,10 @@
     </section>
 
     <!-- PROCESS -->
-    <section class="section bg-gray" id="process" aria-labelledby="process-h">
+    <section class="section bg-black" id="process" aria-labelledby="process-h">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">05</p>
+          <p class="eyebrow">06</p>
           <h2 id="process-h">How it works</h2>
         </header>
         <ol class="process" id="processList"></ol>
@@ -137,7 +154,7 @@
     </section>
 
     <!-- LOGOS -->
-    <section class="logos bg-black" aria-label="Companies and brands I've worked with">
+    <section class="logos bg-gray" aria-label="Companies and brands I've worked with">
       <div class="wrap logos-head">
         <p class="eyebrow">Companies and brands I've worked with</p>
         <button class="mini-toggle" id="marqueeToggle" aria-pressed="false">Pause</button>
@@ -148,7 +165,7 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section bg-gray contact" id="contact" aria-labelledby="contact-h">
+    <section class="section bg-black contact" id="contact" aria-labelledby="contact-h">
       <div class="wrap">
         <h2 id="contact-h" class="reveal">Got a product?<br>Let's find its story.</h2>
         <div class="contact-links reveal">
@@ -194,9 +211,9 @@
     </figure>
   </div>
 
-  <script src="../assets/js/data.js?v=32"></script>
-  <script src="../assets/js/data.en.js?v=32"></script>
-  <script src="../assets/js/main.js?v=32"></script>
-  <script src="../assets/js/a11y.js?v=32"></script>
+  <script src="../assets/js/data.js?v=33"></script>
+  <script src="../assets/js/data.en.js?v=33"></script>
+  <script src="../assets/js/main.js?v=33"></script>
+  <script src="../assets/js/a11y.js?v=33"></script>
 </body>
 </html>

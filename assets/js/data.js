@@ -1,7 +1,7 @@
-﻿/* All site content lives here. Edit texts, order and videos in this file only. */
+/* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 32,
+  version: 33,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -13,10 +13,13 @@ window.SITE = {
   hero: ['sacara-2', 'snips-1', 'nooshka-1', 'particle-gravite', 'legeneral-1', 'spec-knife',
          'snips-3', 'particle-scent', 'sacara-3', 'spec-bali', 'film-garden', 'spec-go'],
 
+  /* Footnote for clients marked adarena: true (made to the client's real brief in an AdArena competition) */
+  adarenaNote: 'הסרטונים נעשו לפי בריף אמיתי ועבור הלקוח עצמו, במסגרת תחרות בפלטפורמת AdArena.',
+
   /* Client projects, in display order. featured: true = big card. */
   clients: [
     {
-      id: 'snips', name: 'Snips', logo: 'snips',
+      id: 'snips', name: 'Snips', logo: 'snips', adarena: true,
       tag: 'אפליקציית סדרות קצרות',
       about: 'סדרת פרסומות לאפליקציית הסטרימינג Snips: סיפורים שלמים בתוך דקה, בדיוק כמו המוצר.',
       groups: [{ videos: [
@@ -55,6 +58,14 @@ window.SITE = {
       ]}]
     },
     {
+      id: 'runi', name: 'Reichman University', logo: 'runi', adarena: true,
+      tag: 'אקדמיה',
+      about: 'פרסומת לתואר ראשון באוניברסיטת רייכמן.',
+      groups: [{ videos: [
+        { id: 'runi-1', title: 'לימודי תואר ראשון' }
+      ]}]
+    },
+    {
       /* Loi de Murphy is hidden until the client publishes it: add back
          { id: 'maison-murphy', title: 'Loi de Murphy' } (re-encode the newer, better file first).
          span: true would make this a full-width card (Barak preferred the regular size). */
@@ -68,7 +79,7 @@ window.SITE = {
       ]}]
     },
     {
-      id: 'sacara', name: 'SACARA', logo: 'sacara',
+      id: 'sacara', name: 'SACARA', logo: 'sacara', adarena: true,
       tag: 'בשמים',
       about: 'סדרת סרטוני מוצר לבשמים של SACARA.',
       groups: [{ videos: [
@@ -87,7 +98,17 @@ window.SITE = {
       ]}]
     },
     {
-      id: 'deel', name: 'Deel', logo: 'deel',
+      /* LED screens for an event (the kfir-prod project). photos: stills shown under the videos */
+      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop',
+      tag: 'הפקת אירועים · מסכי לד',
+      about: 'אנימציה למסכי הלד של "יום הסידורים" לפצועי ופצועות צה"ל, אירוע של FIDF בהפקת Raindrop. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד שמתנגנים יחד בלופ חלק של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה, בלי שהטקסט מאבד חדות על הלד.',
+      groups: [{ videos: [
+        { id: 'raindrop-1', title: 'שלושת המסכים' }
+      ]}],
+      photos: [{ src: 'raindrop-live', caption: 'המסכים באולם, לפני תחילת האירוע' }]
+    },
+    {
+      id: 'deel', name: 'Deel', logo: 'deel', adarena: true,
       tag: 'HR וגיוס גלובלי',
       about: 'פרסומת לפלטפורמת ה-HR הגלובלית Deel.',
       groups: [{ videos: [
@@ -95,7 +116,7 @@ window.SITE = {
       ]}]
     },
     {
-      id: 'legeneral', name: 'Le Général', logo: 'legeneral',
+      id: 'legeneral', name: 'Le Général', logo: 'legeneral', adarena: true,
       tag: 'נדל"ן יוקרה',
       about: 'סרטי תדמית לפרויקט המגורים Le Général.',
       groups: [{ videos: [
@@ -123,14 +144,22 @@ window.SITE = {
     ]}] }
   ],
 
+  /* Animation: promo and brand films made fully with AI (section 03). Same card shape as spec.
+     Order = right to left on screen. */
+  anims: [
+    { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה · ביוזמתי', coverPos: 'center top',
+      about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
+      groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] }
+  ],
+
   /* Short films and personal work. Order = right to left on screen. */
   films: [
+    { id: 'film-aboutme', title: 'משבר גיל 30', tag: 'סיכום העשור שלי, מהצבא ועד היום' },
     { id: 'film-firstday', title: 'היום הראשון', tag: 'פרק פיילוט' },
     { id: 'film-statues', title: 'אילו הייתה מצלמה', tag: 'יצירות מופת מהעבר, כאילו צולמו בזמן אמת' },
     { id: 'film-garden', title: 'ליזי בורדן', tag: "אומאז' לסדרה 'מפלצת: ליזי בורדן' של נטפליקס" },
     { id: 'film-kitchen', title: 'אלמוזנינו מקררים', tag: 'מערכון' },
     { id: 'film-football', title: 'קיליאן אמבפה', tag: 'סרט קצר' },
-    { id: 'spec-halloween', title: 'מדידת תחפושות', tag: 'UGC · האלווין' },
     { id: 'film-studio', title: 'הסטודיו', tag: 'הכירו את הצוות שלי' }
   ],
 

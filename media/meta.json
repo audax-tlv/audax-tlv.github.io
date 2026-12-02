@@ -218,5 +218,25 @@
         "id":  "maison-newton",
         "duration":  25.7,
         "landscape":  false
+    },
+    {
+        "id":  "film-aboutme",
+        "duration":  73.3,
+        "landscape":  true
+    },
+    {
+        "id":  "runi-1",
+        "duration":  44.2,
+        "landscape":  false
+    },
+    {
+        "id":  "raindrop-1",
+        "duration":  30,
+        "landscape":  true
+    },
+    {
+        "id":  "anim-cover",
+        "duration":  31,
+        "landscape":  false
     }
 ]

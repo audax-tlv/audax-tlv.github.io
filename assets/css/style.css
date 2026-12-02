@@ -37,6 +37,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.1; letter-spacing: -0.0
 p { margin: 0; }
 
 .wrap { width: 100%; max-width: 1360px; margin-inline: auto; padding-inline: var(--gutter); }
+/* Work sections are narrower on big screens so the cards stay smaller, still 4 per row (Barak, 2.12.2026) */
+#clients .wrap, #anim .wrap, #spec .wrap, #films .wrap { max-width: 1120px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip {
   position: fixed; top: 8px; inset-inline-start: 8px; z-index: 100;
@@ -203,6 +205,10 @@ p { margin: 0; }
   content: ''; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(to top, rgba(12,12,11,.92) 0%, rgba(12,12,11,.25) 45%, rgba(12,12,11,0) 70%);
 }
+/* Cards whose cover has its own text: a deeper shade so our logo and tag stay readable */
+.card--scrim::before {
+  background: linear-gradient(to top, rgba(12,12,11,.97) 0%, rgba(12,12,11,.9) 32%, rgba(12,12,11,.35) 55%, rgba(12,12,11,0) 72%);
+}
 .card-body {
   position: absolute; z-index: 2; inset: auto 0 0 0; padding: 22px 24px;
   display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
@@ -216,6 +222,15 @@ p { margin: 0; }
 }
 .client-grid--small .card-body { flex-direction: column; align-items: flex-start; padding: 16px; }
 .client-grid--small .card-body .logo { height: 34px; }
+/* Client cards (2.12.2026): trimmed logos with balanced sizes (STRIP in main.js), flush to the right
+   edge and the same gap above the tag line on every card */
+.client-grid .card-body .logo {
+  display: block; margin: 0; width: calc(var(--w) * .72 * var(--k, 1)); max-width: 100%; height: auto;
+}
+.client-grid .card-body .card-name {
+  display: block; font-size: 17px; line-height: 1.2; white-space: nowrap; letter-spacing: .01em;
+}
+.client-grid .card-meta { margin-top: 10px; }
 
 /* Spec */
 .spec-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 14px; }
@@ -289,6 +304,10 @@ p { margin: 0; }
 .project-logo .logo { height: 64px; margin-inline-start: -12px; }
 .project-head h2 { font-size: clamp(40px, 6vw, 84px); }
 .project-about { color: #cfcac1; font-size: 19px; }
+.project-photo { margin: 40px 0 0; max-width: 900px; }
+.project-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.project-photo figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+.project-note { color: var(--muted); font-size: 14px; margin-top: 28px; max-width: 60ch; }
 .group + .group { margin-top: 72px; }
 .group-title { font-size: 13px; letter-spacing: .14em; color: var(--muted); margin-bottom: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
 .video-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
@@ -454,6 +473,11 @@ html[data-a11y-motion] .reveal { opacity: 1; transform: none; }
 .carousel-btn:hover:not(:disabled) { border-color: var(--text); }
 .carousel-btn:disabled { opacity: .3; cursor: default; }
 @media (max-width: 1080px) { .carousel { --visible: 3; } }
+/* Desktop: concept and film cards match the client cards exactly (same width, gap and 3:4 shape; Barak, 2.12.2026) */
+@media (min-width: 1081px) {
+  .carousel { --gap: 20px; }
+  .spec-grid .card, .film-grid .card { aspect-ratio: 3 / 4; }
+}
 @media (max-width: 520px) { .carousel { --visible: 2; --gap: 10px; } .carousel-nav { margin-top: -16px; } }
 @media (prefers-reduced-motion: reduce) { .carousel { scroll-behavior: auto; } }
 

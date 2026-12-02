@@ -1,12 +1,16 @@
 /* English texts for /en/. Only words live here: order, videos and images come from data.js,
    so new work added there shows up in both languages (with the Hebrew text until translated here). */
 window.SITE_EN = {
+  adarenaNote: 'These videos were made to a real brief, for the client itself, as part of a competition on the AdArena platform.',
   projects: {
     snips: { tag: 'Short-series streaming app', about: 'A series of ads for the Snips streaming app: complete stories in under a minute, just like the product.' },
     particle: { tag: "Men's grooming", about: 'Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.' },
     maison: { tag: 'Fragrance', about: 'Brand films for the perfume house Maison du Miel.' },
     nooshka: { tag: 'Boutique furniture studio', about: 'Films for Studio Nooshka, a boutique furniture studio: the launch of the Dual collection, from raw timber in the workshop to the finished piece at home, and a brand film for the studio.' },
     shani: { tag: 'Cosmetics & skin care', about: 'Videos for Shani Skin Care, a facial treatment and skin care clinic.' },
+    cover: { tag: 'Animated promo · self-initiated', about: 'An animated promo for the Cover app, which brings pensions, savings and insurance into one place. Made entirely with AI, voiceover included, on my own initiative and not commissioned by the brand.' },
+    raindrop: { tag: 'Event production · LED screens', about: 'Animation for the LED screens at "Yom HaSidurim", an FIDF event for wounded IDF soldiers, produced by Raindrop. An existing design came to life: a center screen and two side screens playing together in a seamless 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer, while the text stays sharp on the LED.', photos: ['The screens in the hall, before the event began'] },
+    runi: { tag: 'Higher education', about: 'An ad for undergraduate studies at Reichman University.' },
     sacara: { tag: 'Fragrance', about: 'A series of product videos for SACARA fragrances.' },
     deel: { tag: 'Global HR & hiring', about: 'An ad for the global HR platform Deel.' },
     legeneral: { tag: 'Luxury real estate', about: 'Brand films for the Le Général residential project.' },
@@ -20,6 +24,8 @@ window.SITE_EN = {
   },
   groups: { UGC: 'UGC' },
   videos: {
+    'runi-1': 'Undergraduate Studies',
+    'raindrop-1': 'All three screens',
     'snips-1': 'The Wedding',
     'snips-2': 'The Office',
     'snips-3': 'Big Stories',
@@ -32,6 +38,7 @@ window.SITE_EN = {
     'particle-shampoo': '5 Reasons · Shampoo'
   },
   films: {
+    'film-aboutme': { title: 'The 30 Crisis', tag: 'My twenties, from the army to today' },
     'film-firstday': { title: 'First Day', tag: 'Pilot episode' },
     'film-statues': { title: 'If There Had Been a Camera', tag: 'Masterpieces of the past, as if filmed live' },
     'film-garden': { title: 'Lizzie Borden', tag: "A homage to Netflix's Monster series" },
