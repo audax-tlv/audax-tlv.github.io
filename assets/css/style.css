@@ -310,6 +310,9 @@ p { margin: 0; }
 .project-note { color: var(--muted); font-size: 14px; margin-top: 28px; max-width: 60ch; }
 .group + .group { margin-top: 72px; }
 .group-title { font-size: 13px; letter-spacing: .14em; color: var(--muted); margin-bottom: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
+/* Groups that are events (Raindrop): a real heading and a short explanation */
+.group-title--event { font-size: 24px; letter-spacing: 0; color: var(--text); font-weight: 700; margin-bottom: 10px; }
+.group-about { color: #cfcac1; font-size: 16px; max-width: 70ch; margin: 0 0 24px; }
 .video-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .video-grid--few { grid-template-columns: repeat(3, minmax(0, 340px)); }
 .vcard { display: grid; gap: 12px; padding: 0; border: 0; background: none; cursor: pointer; text-align: start; }

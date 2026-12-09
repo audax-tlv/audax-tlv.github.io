@@ -25,11 +25,19 @@
   if (L) {
     S.clients.concat(S.spec, S.anims || []).forEach(function (p) {
       var o = L.projects[p.id] || {};
+      if (o.name) p.name = o.name;
       if (o.tag) p.tag = o.tag;
       if (o.about) p.about = o.about;
       if (o.photos && p.photos) p.photos.forEach(function (ph, i) { if (o.photos[i]) ph.caption = o.photos[i]; });
-      p.groups.forEach(function (g) {
+      p.groups.forEach(function (g, gi) {
         if (g.title && L.groups[g.title]) g.title = L.groups[g.title];
+        /* o.groups (optional): per-group texts by order, for groups that are events */
+        var og = o.groups && o.groups[gi];
+        if (og) {
+          if (og.title) g.title = og.title;
+          if (og.about) g.about = og.about;
+          if (og.photos && g.photos) g.photos.forEach(function (ph, i) { if (og.photos[i]) ph.caption = og.photos[i]; });
+        }
         g.videos.forEach(function (v) { if (L.videos[v.id]) v.title = L.videos[v.id]; });
       });
     });
@@ -212,14 +220,15 @@
   function specCard(p) {
     var vids = allVideos(p);
     return el('button', {
-      class: 'card reveal', 'aria-label': p.name + ', ' + p.tag,
+      class: 'card reveal' + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + p.tag,
       /* A page of its own when there are several videos or an explanation (about) to show */
       onclick: function () { vids.length > 1 || p.about ? go('s', p.id) : openPlayer(vids[0].id); }
     }, [
       el('div', { class: 'card-media' }, [el('img', { src: poster(vids[0].id), alt: '', loading: 'lazy', style: p.coverPos ? 'object-position:' + p.coverPos : null })]),
       el('span', { class: 'play-badge', html: PLAY_SVG }),
       el('div', { class: 'card-body' }, [
-        el('span', { class: 'card-name', text: p.name }),
+        /* nameInImage: the cover already shows the title, so the name is for screen readers only */
+        el('span', { class: 'card-name' + (p.nameInImage ? ' sr' : ''), text: p.name }),
         el('span', { class: 'card-meta', text: vids.length > 1 ? p.tag + ' · ' + plural(vids.length) : p.tag })
       ])
     ]);
@@ -269,6 +278,14 @@
     var p = list && list.filter(function (x) { return x.id === m[2]; })[0];
     if (p) showProject(p); else hideProject();
   }
+  function photoEls(list) {
+    return (list || []).map(function (ph) {
+      return el('figure', { class: 'project-photo' }, [
+        el('img', { src: R + 'media/photos/' + ph.src + '.webp?v=' + S.version, alt: ph.caption, loading: 'lazy' }),
+        el('figcaption', { text: ph.caption })
+      ]);
+    });
+  }
   function showProject(p) {
     if (project.hidden) lastFocus = document.activeElement;
     $('#projectLogo').innerHTML = '';
@@ -291,15 +308,15 @@
           ])
         ]));
       });
-      groups.appendChild(el('section', { class: 'group' }, [g.title ? el('h3', { class: 'group-title', text: g.title }) : null, grid]));
+      /* A group can be an event of its own: title, short about, videos, then its photos */
+      groups.appendChild(el('section', { class: 'group' }, [
+        g.title ? el('h3', { class: 'group-title' + (g.about ? ' group-title--event' : ''), text: g.title }) : null,
+        g.about ? el('p', { class: 'group-about', text: g.about }) : null,
+        grid
+      ].concat(photoEls(g.photos))));
     });
     /* p.photos (optional): stills such as the work seen live, shown under the videos */
-    (p.photos || []).forEach(function (ph) {
-      groups.appendChild(el('figure', { class: 'project-photo' }, [
-        el('img', { src: R + 'media/photos/' + ph.src + '.webp?v=' + S.version, alt: ph.caption, loading: 'lazy' }),
-        el('figcaption', { text: ph.caption })
-      ]));
-    });
+    photoEls(p.photos).forEach(function (f) { groups.appendChild(f); });
     if (p.adarena) groups.appendChild(el('p', { class: 'project-note', text: '* ' + S.adarenaNote }));
     project.hidden = false;
     project.scrollTop = 0;

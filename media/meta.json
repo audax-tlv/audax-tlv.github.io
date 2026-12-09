@@ -253,5 +253,35 @@
         "id":  "raindrop-4",
         "duration":  30,
         "landscape":  false
+    },
+    {
+        "id":  "anim-ww3",
+        "duration":  85.8,
+        "landscape":  true
+    },
+    {
+        "id":  "anim-site",
+        "duration":  36.6,
+        "landscape":  false
+    },
+    {
+        "id":  "raindrop-5",
+        "duration":  50,
+        "landscape":  true
+    },
+    {
+        "id":  "raindrop-6",
+        "duration":  50,
+        "landscape":  false
+    },
+    {
+        "id":  "raindrop-7",
+        "duration":  50,
+        "landscape":  false
+    },
+    {
+        "id":  "raindrop-8",
+        "duration":  170,
+        "landscape":  false
     }
 ]

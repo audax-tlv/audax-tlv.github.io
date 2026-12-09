@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 34,
+  version: 35,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -101,14 +101,27 @@ window.SITE = {
       /* LED screens for an event (the kfir-prod project). photos: stills shown under the videos */
       id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop',
       tag: 'הפקת אירועים · מסכי לד',
-      about: 'אנימציה למסכי הלד של "יום הסידורים" לפצועי ופצועות צה"ל, אירוע של FIDF בהפקת Raindrop. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד שמתנגנים יחד בלופ חלק של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה, בלי שהטקסט מאבד חדות על הלד.',
-      groups: [{ videos: [
-        { id: 'raindrop-1', title: 'שלושת המסכים' },
-        { id: 'raindrop-2', title: 'המסך המרכזי עם הסרטון' },
-        { id: 'raindrop-3', title: 'מסך צד · FIDF' },
-        { id: 'raindrop-4', title: 'מסך צד · האגודה למען החייל' }
-      ]}],
-      photos: [{ src: 'raindrop-live', caption: 'המסכים באולם, לפני תחילת האירוע' }]
+      about: 'אנימציה למסכי לד באירועים בהפקת Raindrop: מסכים מרכזיים, מסכי צד וקוביות שמתנגנים יחד בלופ חלק, בלי שהטקסט מאבד חדות על הלד.',
+      /* Each group is one event: title, about and photos per event */
+      groups: [
+        { title: 'יום הסידורים · FIDF',
+          about: 'אירוע של FIDF לפצועי ופצועות צה"ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.',
+          videos: [
+            { id: 'raindrop-1', title: 'שלושת המסכים' },
+            { id: 'raindrop-2', title: 'המסך המרכזי עם הסרטון' },
+            { id: 'raindrop-3', title: 'מסך צד · FIDF' },
+            { id: 'raindrop-4', title: 'מסך צד · האגודה למען החייל' }
+          ],
+          photos: [{ src: 'raindrop-live', caption: 'המסכים באולם, לפני תחילת האירוע' }] },
+        { title: 'NEXT · פיס ארנה ירושלים',
+          about: 'ערב לפצועות ופצועי צה"ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.',
+          videos: [
+            { id: 'raindrop-5', title: 'המסך המרכזי' },
+            { id: 'raindrop-6', title: 'מסך צד' },
+            { id: 'raindrop-7', title: 'קובייה' },
+            { id: 'raindrop-8', title: 'מסך צד עם סרטון' }
+          ] }
+      ]
     },
     {
       id: 'deel', name: 'Deel', logo: 'deel', adarena: true,
@@ -150,9 +163,13 @@ window.SITE = {
   /* Animation: promo and brand films made fully with AI (section 03). Same card shape as spec.
      Order = right to left on screen. */
   anims: [
+    { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX',
+      groups: [{ videos: [{ id: 'anim-ww3', title: 'מלחמת העולם השלישית?' }] }] },
     { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה', coverPos: 'center top',
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
-      groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] }
+      groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] },
+    { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש',
+      groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] }
   ],
 
   /* Short films and personal work. Order = right to left on screen. */
