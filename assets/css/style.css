@@ -304,7 +304,7 @@ p { margin: 0; }
 .project-logo .logo { height: 64px; margin-inline-start: -12px; }
 .project-head h2 { font-size: clamp(40px, 6vw, 84px); }
 .project-about { color: #cfcac1; font-size: 19px; }
-.project-photo { margin: 40px 0 0; max-width: 900px; }
+.project-photo { margin: 28px 0 0; max-width: 420px; }
 .project-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .project-photo figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
 .project-note { color: var(--muted); font-size: 14px; margin-top: 28px; max-width: 60ch; }

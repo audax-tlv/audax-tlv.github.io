@@ -164,7 +164,8 @@
   function buildLogos() {
     var track = $('#logos');
     /* SACARA and Deel removed from the strip (Barak, 2.12.2026); they stay as client cards */
-    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral', 'adarena', 'raindrop', 'inbal', 'runi'];
+    var keys = ['snips', 'particle', 'maison', 'nooshka', 'shani', 'legeneral', 'adarena', 'raindrop', 'inbal'];
+    /* Reichman removed from the strip (Barak, 9.12.2026); it stays as a client card */
     for (var copy = 0; copy < 4; copy++) {
       keys.forEach(function (k) {
         var img = stripImg(k);

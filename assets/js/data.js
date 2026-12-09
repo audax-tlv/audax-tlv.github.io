@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 35,
+  version: 36,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -99,7 +99,7 @@ window.SITE = {
     },
     {
       /* LED screens for an event (the kfir-prod project). photos: stills shown under the videos */
-      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop',
+      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop', coverImage: 'raindrop-card',
       tag: 'הפקת אירועים · מסכי לד',
       about: 'אנימציה למסכי לד באירועים בהפקת Raindrop: מסכים מרכזיים, מסכי צד וקוביות שמתנגנים יחד בלופ חלק, בלי שהטקסט מאבד חדות על הלד.',
       /* Each group is one event: title, about and photos per event */
