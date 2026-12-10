@@ -165,13 +165,13 @@ window.SITE = {
   anims: [
     { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX',
       groups: [{ videos: [{ id: 'anim-ww3', title: 'מלחמת העולם השלישית?' }] }] },
+    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה',
+      groups: [{ videos: [{ id: 'anim-casio', title: 'Casio · Seven Lines' }] }] },
     { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה', coverPos: 'center top',
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
       groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] },
     { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש',
-      groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] },
-    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה',
-      groups: [{ videos: [{ id: 'anim-casio', title: 'Casio · Seven Lines' }] }] }
+      groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] }
   ],
 
   /* Short films and personal work. Order = right to left on screen. */
