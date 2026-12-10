@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 36,
+  version: 37,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -169,7 +169,9 @@ window.SITE = {
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
       groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] },
     { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש',
-      groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] }
+      groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] },
+    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה',
+      groups: [{ videos: [{ id: 'anim-casio', title: 'Casio · Seven Lines' }] }] }
   ],
 
   /* Short films and personal work. Order = right to left on screen. */

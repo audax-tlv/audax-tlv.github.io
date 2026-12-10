@@ -10,6 +10,7 @@ window.SITE_EN = {
     shani: { tag: 'Cosmetics & skin care', about: 'Videos for Shani Skin Care, a facial treatment and skin care clinic.' },
     ww3: { name: 'World War III?', tag: 'VOX-style animation' },
     site: { tag: 'Launch film for the new website' },
+    casio: { tag: 'Seven Lines · Animated brand film' },
     cover: { tag: 'Animated promo', about: 'An animated promo for the Cover app, which brings pensions, savings and insurance into one place. Made entirely with AI, voiceover included, on my own initiative and not commissioned by the brand.' },
     raindrop: { tag: 'Event production · LED screens', about: 'LED screen animation for events produced by Raindrop: center screens, side screens and cubes playing together in a seamless loop, while the text stays sharp on the LED.',
       groups: [
@@ -33,6 +34,7 @@ window.SITE_EN = {
     'runi-1': 'Undergraduate Studies',
     'anim-ww3': 'World War III?',
     'anim-site': 'AUDAX',
+    'anim-casio': 'Casio · Seven Lines',
     'raindrop-1': 'All three screens',
     'raindrop-2': 'Center screen with the film',
     'raindrop-3': 'Side screen · FIDF',

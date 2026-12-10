@@ -283,5 +283,10 @@
         "id":  "raindrop-8",
         "duration":  170,
         "landscape":  false
+    },
+    {
+        "id":  "anim-casio",
+        "duration":  48.2,
+        "landscape":  false
     }
 ]
