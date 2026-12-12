@@ -12,12 +12,14 @@
     one: 'one video', many: ' videos', watch: 'Watch: ',
     heroPlay: 'Play background videos', heroPause: 'Pause background videos',
     play: 'Play', pause: 'Pause', menuOpen: 'Open menu', menuClose: 'Close menu',
-    title: 'AUDAX · Barak Avner · AI Content & Advertising'
+    title: 'AUDAX · Barak Avner · AI Content & Advertising',
+    sec: { a: 'Animation', s: 'Spec ad', f: 'Short film' }, specNote: 'Self-initiated, not commissioned by the brand.'
   } : {
     one: 'סרטון אחד', many: ' סרטונים', watch: 'צפייה: ',
     heroPlay: 'הפעלת הסרטונים ברקע', heroPause: 'עצירת הסרטונים ברקע',
     play: 'הפעלה', pause: 'עצירה', menuOpen: 'פתיחת תפריט', menuClose: 'סגירת תפריט',
-    title: 'AUDAX · ברק אבנר · תוכן ופרסום ב-AI'
+    title: 'AUDAX · ברק אבנר · תוכן ופרסום ב-AI',
+    sec: { a: 'אנימציה', s: 'פרסומת קונספט', f: 'סרט קצר' }, specNote: 'ביוזמתי, לא בהזמנת המותג.'
   };
 
   /* English texts live in data.en.js as overrides keyed by id, so order and videos stay in one place */
@@ -41,7 +43,7 @@
         g.videos.forEach(function (v) { if (L.videos[v.id]) v.title = L.videos[v.id]; });
       });
     });
-    S.films.forEach(function (f) { var o = L.films[f.id]; if (o) { f.title = o.title; f.tag = o.tag; } });
+    S.films.forEach(function (f) { var o = L.films[f.id]; if (o) { f.title = o.title; f.tag = o.tag; if (o.about) f.about = o.about; } });
     S.process = L.process;
     if (L.adarenaNote) S.adarenaNote = L.adarenaNote;
   }
@@ -93,7 +95,11 @@
   /* Lookup: video id -> { brand, title } */
   var TITLES = {};
   S.clients.concat(S.spec, S.anims || []).forEach(function (p) {
-    allVideos(p).forEach(function (v) { TITLES[v.id] = { brand: p.name, title: p.name === v.title ? '' : v.title }; });
+    allVideos(p).forEach(function (v) {
+      var t = v.title === p.name ? '' : v.title;
+      if (t.indexOf(p.name + ' · ') === 0) t = t.slice(p.name.length + 3);
+      TITLES[v.id] = { brand: p.name, title: t };
+    });
   });
   S.films.forEach(function (f) { TITLES[f.id] = { brand: '', title: f.title }; });
   function label(id) {
@@ -218,12 +224,13 @@
       ])
     ]);
   }
-  function specCard(p) {
+  /* Every card in every section opens a work page of its own (#/<kind>/<id>), the same way:
+     a = animation, s = spec ad, f = short film, c = client (Barak, 11.12.2026) */
+  function specCard(p, kind) {
     var vids = allVideos(p);
     return el('button', {
       class: 'card reveal' + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + p.tag,
-      /* A page of its own when there are several videos or an explanation (about) to show */
-      onclick: function () { vids.length > 1 || p.about ? go('s', p.id) : openPlayer(vids[0].id); }
+      onclick: function () { go(kind, p.id); }
     }, [
       el('div', { class: 'card-media' }, [el('img', { src: poster(vids[0].id), alt: '', loading: 'lazy', style: p.coverPos ? 'object-position:' + p.coverPos : null })]),
       el('span', { class: 'play-badge', html: PLAY_SVG }),
@@ -234,50 +241,59 @@
       ])
     ]);
   }
-  function filmCard(f) {
-    return el('button', {
-      class: 'card reveal' + (f.landscape ? ' card--wide' : ''), 'aria-label': f.title + ', ' + f.tag,
-      onclick: function () { openPlayer(f.id); }
-    }, [
-      el('div', { class: 'card-media' }, [el('img', { src: poster(f.id), alt: '', loading: 'lazy' })]),
-      el('span', { class: 'play-badge', html: PLAY_SVG }),
-      el('div', { class: 'card-body' }, [
-        el('span', { class: 'card-name', text: f.title }),
-        el('span', { class: 'card-meta', text: f.tag })
-      ])
-    ]);
-  }
+  /* Short films get the same shape as the other works, so they open the same page */
+  var FILMS = S.films.map(function (f) {
+    return { id: f.id, name: f.title, tag: f.tag, about: f.about, groups: [{ videos: [{ id: f.id, title: f.title }] }] };
+  });
   function buildGrids() {
     S.clients.forEach(function (p) {
       (p.featured ? $('#clientGrid') : $('#clientGridSmall')).appendChild(clientCard(p, p.featured));
     });
     S.spec.forEach(function (p) {
-      var card = specCard(p);
+      var card = specCard(p, 's');
       if (p.wide) { card.classList.add('card--wide'); $('#specFeature').appendChild(card); }
       else $('#specGrid').appendChild(card);
     });
-    (S.anims || []).forEach(function (p) { $('#animGrid').appendChild(specCard(p)); });
-    S.films.forEach(function (f) { $('#filmGrid').appendChild(filmCard(f)); });
+    (S.anims || []).forEach(function (p) { $('#animGrid').appendChild(specCard(p, 'a')); });
+    FILMS.forEach(function (p) { $('#filmGrid').appendChild(specCard(p, 'f')); });
     S.process.forEach(function (s) {
       $('#processList').appendChild(el('li', { class: 'reveal' }, [el('h3', { text: s.title }), el('p', { text: s.text })]));
     });
   }
 
-  /* ---------- Project view (routed by hash: #/c/<id> or #/s/<id>) ---------- */
+  /* ---------- Work page and player, both routed by the hash ----------
+     #/<kind>/<id>          a work page (kind: c client, a animation, s spec ad, f short film)
+     #/<kind>/<id>/v/<vid>  the player above that page
+     #/v/<vid>              the player alone (hero wall)
+     So the phone's back gesture always closes the top layer, and every work has a link to share. */
   var project = $('#project');
-  var lastFocus = null;
-  var openedInSession = false;
+  var player = $('#player');
+  var pv = $('#playerVideo');
+  var lastFocus = null, playerFocus = null;
+  var openedInSession = false, playerInSession = false, autoplay = false;
+  var shownKey = '', shownVideo = '';
+  var LISTS = { c: S.clients, a: S.anims || [], s: S.spec, f: FILMS };
 
+  function findWork(kind, id) {
+    var hit = (LISTS[kind] || []).filter(function (x) { return x.id === id; })[0];
+    /* old links: #/s/<id> was also used for animations */
+    if (!hit && kind === 's') hit = LISTS.a.filter(function (x) { return x.id === id; })[0];
+    return hit;
+  }
   function go(kind, id) {
     history.pushState(null, '', '#/' + kind + '/' + id);
-    openedInSession = true;
+    openedInSession = true; autoplay = true;
     route();
+    autoplay = false;
   }
   function route() {
-    var m = location.hash.match(/^#\/(c|s)\/([\w-]+)$/);
-    var list = m && (m[1] === 'c' ? S.clients : S.spec.concat(S.anims || []));
-    var p = list && list.filter(function (x) { return x.id === m[2]; })[0];
-    if (p) showProject(p); else hideProject();
+    var m = location.hash.match(/^#\/(c|a|s|f)\/([\w-]+)(?:\/v\/([\w-]+))?$/);
+    var mv = location.hash.match(/^#\/v\/([\w-]+)$/);
+    var p = m && findWork(m[1], m[2]);
+    if (p) { if (project.hidden || shownKey !== m[1] + '/' + m[2]) showProject(p, m[1]); }
+    else hideProject();
+    var vid = p ? m[3] : (mv && mv[1]);
+    if (vid) showPlayer(vid); else hidePlayer();
   }
   function photoEls(list) {
     return (list || []).map(function (ph) {
@@ -287,38 +303,62 @@
       ]);
     });
   }
-  function showProject(p) {
+  function vcard(v, p) {
+    var t = (TITLES[v.id] || {}).title || '';
+    var land = meta[v.id] && meta[v.id].landscape;
+    return el('button', { class: 'vcard' + (land ? ' vcard--wide' : ''), 'aria-label': (t || p.name) + ', ' + fmtDur(meta[v.id] && meta[v.id].duration), onclick: function () { openPlayer(v.id); } }, [
+      el('div', { class: 'vcard-media' }, [
+        el('img', { src: poster(v.id), alt: '', loading: 'lazy' }),
+        el('span', { class: 'play-badge', html: PLAY_SVG })
+      ]),
+      el('span', { class: 'vcard-title' }, [
+        el('bdi', { text: t }),
+        el('span', { class: 'vcard-dur', text: fmtDur(meta[v.id] && meta[v.id].duration) })
+      ])
+    ]);
+  }
+  function stopSingle() {
+    var sv = $('#projectGroups .single-video');
+    if (sv) { sv.pause(); sv.removeAttribute('src'); sv.load(); }
+  }
+  function showProject(p, kind) {
     if (project.hidden) lastFocus = document.activeElement;
-    $('#projectLogo').innerHTML = '';
-    if (p.logo) $('#projectLogo').appendChild(logoImg(p.logo));
-    $('#projectTag').textContent = p.tag;
-    $('#projectTitle').textContent = p.name;
-    $('#projectAbout').textContent = (p.about || '') + (p.adarena ? ' *' : '');
+    stopSingle();
+    shownKey = kind + '/' + p.id;
+    var vids = allVideos(p);
+    /* One video and nothing else (no events, no photos): the video itself is the page */
+    var single = vids.length === 1 && !p.photos && !p.groups.some(function (g) { return g.title || g.photos; });
+    var land = single && meta[vids[0].id] && meta[vids[0].id].landscape;
+    project.classList.toggle('project--single', single);
+    project.classList.toggle('project--portrait', single && !land);
+
+    /* Header, the same order everywhere: name (or the client's logo), what it is, one sentence, a small note */
+    var title = $('#projectTitle'); title.innerHTML = '';
+    if (p.logo && STRIP[p.logo]) title.appendChild(stripImg(p.logo)); else title.textContent = p.name;
+    $('#projectSub').textContent = kind === 'c' ? p.tag : T.sec[kind] + ' · ' + p.tag;
+    $('#projectAbout').textContent = (p.about || '') + (p.adarena ? '\u00a0*' : '');
+    $('#projectNote').textContent = p.adarena ? '* ' + S.adarenaNote : (kind === 's' ? T.specNote : '');
+
     var groups = $('#projectGroups'); groups.innerHTML = '';
-    p.groups.forEach(function (g) {
-      var grid = el('div', { class: 'video-grid' + (g.videos.length < 4 ? ' video-grid--few' : '') });
-      g.videos.forEach(function (v) {
-        grid.appendChild(el('button', { class: 'vcard', onclick: function () { openPlayer(v.id); } }, [
-          el('div', { class: 'vcard-media' }, [
-            el('img', { src: poster(v.id), alt: '', loading: 'lazy' }),
-            el('span', { class: 'play-badge', html: PLAY_SVG })
-          ]),
-          el('span', { class: 'vcard-title' }, [
-            document.createTextNode(v.title),
-            el('span', { class: 'vcard-dur', text: fmtDur(meta[v.id] && meta[v.id].duration) })
-          ])
-        ]));
+    if (single) {
+      var sv = el('video', { class: 'single-video', controls: '', playsinline: '', preload: 'metadata', poster: poster(vids[0].id), 'aria-label': p.name });
+      sv.src = R + 'media/videos/' + vids[0].id + '.mp4';
+      groups.appendChild(sv);
+      if (autoplay) sv.play().catch(function () {});
+    } else {
+      p.groups.forEach(function (g) {
+        var grid = el('div', { class: 'video-grid' }, g.videos.map(function (v) { return vcard(v, p); }));
+        /* A group can be an event of its own: title, short about, videos, then its photos */
+        groups.appendChild(el('section', { class: 'group' }, [
+          g.title ? el('h3', { class: 'group-title' + (g.about ? ' group-title--event' : ''), text: g.title }) : null,
+          g.about ? el('p', { class: 'group-about', text: g.about }) : null,
+          grid
+        ].concat(photoEls(g.photos))));
       });
-      /* A group can be an event of its own: title, short about, videos, then its photos */
-      groups.appendChild(el('section', { class: 'group' }, [
-        g.title ? el('h3', { class: 'group-title' + (g.about ? ' group-title--event' : ''), text: g.title }) : null,
-        g.about ? el('p', { class: 'group-about', text: g.about }) : null,
-        grid
-      ].concat(photoEls(g.photos))));
-    });
-    /* p.photos (optional): stills such as the work seen live, shown under the videos */
-    photoEls(p.photos).forEach(function (f) { groups.appendChild(f); });
-    if (p.adarena) groups.appendChild(el('p', { class: 'project-note', text: '* ' + S.adarenaNote }));
+      /* p.photos (optional): stills such as the work seen live, shown under the videos */
+      photoEls(p.photos).forEach(function (f) { groups.appendChild(f); });
+    }
+    heroVideos.forEach(function (v) { v.pause(); });
     project.hidden = false;
     project.scrollTop = 0;
     document.body.classList.add('locked');
@@ -327,24 +367,32 @@
   }
   function hideProject() {
     if (project.hidden) return;
+    stopSingle();
+    shownKey = '';
     project.hidden = true;
     document.body.classList.remove('locked');
     document.title = T.title;
+    resumeHero();
     if (lastFocus) lastFocus.focus();
   }
   function closeProject() {
     if (openedInSession) { openedInSession = false; history.back(); }
-    else { history.replaceState(null, '', location.pathname); route(); }
+    else { history.replaceState(null, '', location.pathname + location.search); route(); }
   }
   $('[data-close-project]').addEventListener('click', closeProject);
   window.addEventListener('popstate', route);
 
   /* ---------- Player ---------- */
-  var player = $('#player');
-  var pv = $('#playerVideo');
-  var playerFocus = null;
   function openPlayer(id) {
-    playerFocus = document.activeElement;
+    var base = location.hash.match(/^#\/(c|a|s|f)\/[\w-]+/);
+    history.pushState(null, '', (base ? base[0] : '#') + '/v/' + id);
+    playerInSession = true;
+    route();
+  }
+  function showPlayer(id) {
+    if (!player.hidden && shownVideo === id) return;
+    if (player.hidden) playerFocus = document.activeElement;
+    shownVideo = id;
     pv.poster = poster(id);
     pv.src = R + 'media/videos/' + id + '.mp4';
     var cap = $('#playerCaption'); cap.innerHTML = '';
@@ -355,15 +403,28 @@
     $('[data-close-player]').focus();
     pv.play().catch(function () {});
   }
-  function closePlayer() {
+  function hidePlayer() {
+    if (player.hidden) return;
     pv.pause(); pv.removeAttribute('src'); pv.load();
+    shownVideo = '';
     player.hidden = true;
-    if (project.hidden) document.body.classList.remove('locked');
-    if (!heroPaused) heroVideos.forEach(function (v) {
+    if (project.hidden) { document.body.classList.remove('locked'); resumeHero(); }
+    if (playerFocus && document.contains(playerFocus) && playerFocus.offsetParent) playerFocus.focus();
+  }
+  function closePlayer() {
+    if (playerInSession) { playerInSession = false; history.back(); }
+    else {
+      var base = location.hash.match(/^#\/(c|a|s|f)\/[\w-]+/);
+      history.replaceState(null, '', base ? base[0] : location.pathname + location.search);
+      route();
+    }
+  }
+  function resumeHero() {
+    if (heroPaused) return;
+    heroVideos.forEach(function (v) {
       var r = v.getBoundingClientRect();
       if (r.bottom > 0 && r.top < innerHeight) v.play().catch(function () {});
     });
-    if (playerFocus) playerFocus.focus();
   }
   $('[data-close-player]').addEventListener('click', closePlayer);
   player.addEventListener('click', function (e) { if (e.target === player) closePlayer(); });

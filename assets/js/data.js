@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 37,
+  version: 38,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -146,13 +146,13 @@ window.SITE = {
      wide: true = full-width card above the row (for horizontal videos).
      Row order = right to left on screen (RTL): GO, L'Oréal, Bali, Ruby Bay, Audi × Adidas, Knife, Swimwear. */
   spec: [
-    { id: 'go', name: 'GO by Tnuva', tag: 'משקה חלבון', groups: [{ videos: [{ id: 'spec-go', title: 'GO by Tnuva' }] }] },
-    { id: 'loreal', name: "L'Oréal Men Expert", tag: 'דאודורנט לגבר', groups: [{ videos: [{ id: 'spec-loreal', title: "L'Oréal Men Expert" }] }] },
-    { id: 'bali', name: 'Bali', tag: 'משקה קוקוס', groups: [{ videos: [{ id: 'spec-bali', title: 'Bali' }] }] },
-    { id: 'rubybay', name: 'Ruby Bay', tag: 'אופנה', groups: [{ videos: [{ id: 'spec-rubybay', title: 'Ruby Bay' }] }] },
-    { id: 'audi-adidas', name: 'Audi × Adidas', tag: 'פורמולה 1', groups: [{ videos: [{ id: 'spec-audi-adidas', title: 'Audi × Adidas' }] }] },
-    { id: 'knife', name: 'Knife', tag: 'סכין שף', groups: [{ videos: [{ id: 'spec-knife', title: 'Knife' }] }] },
-    { id: 'swim', name: 'Swimwear', tag: 'קולקציית בגדי ים', groups: [{ videos: [
+    { id: 'go', name: 'GO by Tnuva', tag: 'משקה חלבון', about: 'פרסומת למשקה החלבון GO של תנובה, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-go', title: 'GO by Tnuva' }] }] },
+    { id: 'loreal', name: "L'Oréal Men Expert", tag: 'דאודורנט לגבר', about: 'פרסומת לדאודורנט L\'Oréal Men Expert, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-loreal', title: "L'Oréal Men Expert" }] }] },
+    { id: 'bali', name: 'Bali', tag: 'משקה קוקוס', about: 'פרסומת למשקה הקוקוס Bali, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-bali', title: 'Bali' }] }] },
+    { id: 'rubybay', name: 'Ruby Bay', tag: 'אופנה', about: 'פרסומת למותג האופנה Ruby Bay, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-rubybay', title: 'Ruby Bay' }] }] },
+    { id: 'audi-adidas', name: 'Audi × Adidas', tag: 'פורמולה 1', about: 'פרסומת לשיתוף של Audi ו-Adidas בעולם הפורמולה 1, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-audi-adidas', title: 'Audi × Adidas' }] }] },
+    { id: 'knife', name: 'Knife', tag: 'סכין שף', about: 'פרסומת לסכין שף, שנוצרה כולה ב-AI.', groups: [{ videos: [{ id: 'spec-knife', title: 'Knife' }] }] },
+    { id: 'swim', name: 'Swimwear', tag: 'קולקציית בגדי ים', about: 'שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.', groups: [{ videos: [
       { id: 'spec-swim-1', title: 'Swimwear 01' }, { id: 'spec-swim-2', title: 'Swimwear 02' },
       { id: 'spec-swim-3', title: 'Swimwear 03' }, { id: 'spec-swim-4', title: 'Swimwear 04' },
       { id: 'spec-swim-5', title: 'Swimwear 05' }, { id: 'spec-swim-6', title: 'Swimwear 06' },
@@ -163,26 +163,26 @@ window.SITE = {
   /* Animation: promo and brand films made fully with AI (section 03). Same card shape as spec.
      Order = right to left on screen. */
   anims: [
-    { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX',
+    { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX', about: 'פרק 2 בסדרה "מחשבות לפני השינה": האם אנחנו כבר במלחמת העולם השלישית? אנימציית קולאז\' בסגנון VOX, שנבנתה כולה בקוד.',
       groups: [{ videos: [{ id: 'anim-ww3', title: 'מלחמת העולם השלישית?' }] }] },
-    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה',
+    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה', about: 'סרט מותג ביוזמתי לשעון הקלאסי של Casio: שבעה קווים של תצוגה דיגיטלית, וכל השאר זה אתה.',
       groups: [{ videos: [{ id: 'anim-casio', title: 'Casio · Seven Lines' }] }] },
     { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה', coverPos: 'center top',
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
       groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] },
-    { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש',
+    { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש', about: 'סרטון ההשקה של האתר הזה: נקודה צהובה שמובילה בין העבודות, באנימציה בקוד ובקריינות של הקול שלי.',
       groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] }
   ],
 
   /* Short films and personal work. Order = right to left on screen. */
   films: [
-    { id: 'film-aboutme', title: 'משבר גיל 30', tag: 'סיכום העשור שלי, מהצבא ועד היום' },
-    { id: 'film-firstday', title: 'היום הראשון', tag: 'פרק פיילוט' },
-    { id: 'film-statues', title: 'אילו הייתה מצלמה', tag: 'יצירות מופת מהעבר, כאילו צולמו בזמן אמת' },
-    { id: 'film-garden', title: 'ליזי בורדן', tag: "אומאז' לסדרה 'מפלצת: ליזי בורדן' של נטפליקס" },
-    { id: 'film-kitchen', title: 'אלמוזנינו מקררים', tag: 'מערכון' },
-    { id: 'film-football', title: 'קיליאן אמבפה', tag: 'סרט קצר' },
-    { id: 'film-studio', title: 'הסטודיו', tag: 'הכירו את הצוות שלי' }
+    { id: 'film-aboutme', title: 'משבר גיל 30', tag: 'סיכום העשור שלי, מהצבא ועד היום', about: 'פרק 1 בסדרה "מחשבות לפני השינה": עשור שלם, מהצבא ועד גיל 30, בסיפור אישי.' },
+    { id: 'film-firstday', title: 'היום הראשון', tag: 'פרק פיילוט', about: 'פרק פיילוט לסדרה דרמטית, שנוצר כולו ב-AI.' },
+    { id: 'film-statues', title: 'אילו הייתה מצלמה', tag: 'יצירות מופת מהעבר, כאילו צולמו בזמן אמת', about: 'יצירות מופת מוכרות מהעבר, כאילו מישהו צילם אותן בזמן שנוצרו.' },
+    { id: 'film-garden', title: 'ליזי בורדן', tag: "אומאז' לסדרה 'מפלצת: ליזי בורדן' של נטפליקס", about: 'אומאז\' לסדרה "מפלצת: ליזי בורדן" של נטפליקס, בסצנה שנוצרה כולה ב-AI.' },
+    { id: 'film-kitchen', title: 'אלמוזנינו מקררים', tag: 'מערכון', about: 'מערכון קומי, שנוצר כולו ב-AI.' },
+    { id: 'film-football', title: 'קיליאן אמבפה', tag: 'סרט קצר', about: 'סרט קצר על קיליאן אמבפה, שנוצר כולו ב-AI.' },
+    { id: 'film-studio', title: 'הסטודיו', tag: 'הכירו את הצוות שלי', about: 'הכירו את הצוות של הסטודיו שלי, שכולו דמויות AI.' }
   ],
 
   process: [

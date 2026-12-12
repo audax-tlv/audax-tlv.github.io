@@ -300,28 +300,51 @@ p { margin: 0; }
 }
 .close svg { width: 18px; height: 18px; stroke: var(--text); stroke-width: 1.5; fill: none; }
 .close:hover { border-color: var(--text); }
-.project-head { display: grid; gap: 14px; margin-bottom: 56px; max-width: 760px; }
-.project-logo .logo { height: 64px; margin-inline-start: -12px; }
-.project-head h2 { font-size: clamp(40px, 6vw, 84px); }
-.project-about { color: #cfcac1; font-size: 19px; }
+.project-head { max-width: 600px; margin-bottom: 48px; }
+/* Work pages line up with the home page sections: same 1120px column (Barak, 11.12.2026) */
+.project .wrap { max-width: 1120px; }
+/* Name, or the client's trimmed logo in its place (stripImg: --w/--h set per logo) */
+.project-head h2 { font-size: clamp(36px, 4.6vw, 64px); line-height: 1.05; text-wrap: balance; }
+.project-head h2 .logo { display: block; width: calc(var(--w) * 1.3); max-width: 100%; height: auto; }
+.project-sub { color: var(--muted); font-size: 16px; margin-top: 14px; }
+.project-about { color: #cfcac1; font-size: 18px; line-height: 1.65; max-width: 56ch; margin-top: 20px; text-wrap: pretty; }
+.project-note { color: var(--muted); font-size: 14px; line-height: 1.6; max-width: 56ch; margin-top: 16px; }
+.project-sub:empty, .project-about:empty, .project-note:empty { display: none; }
+/* One video and nothing else: the video is the page. Portrait: text beside it on desktop */
+.single-video { display: block; width: 100%; border-radius: var(--radius); background: #000; }
+.project--single:not(.project--portrait) .single-video { max-height: calc(100svh - 120px); }
+@media (min-width: 900px) {
+  .project--portrait .project-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 64px; align-items: start; }
+  .project--portrait .project-head { margin: 0; padding-top: 8px; }
+  .project--portrait .single-video { max-height: calc(100svh - 140px); width: auto; max-width: 100%; margin-inline-start: auto; }
+}
+@media (max-width: 899px) {
+  .project--portrait .single-video { max-height: 78svh; width: auto; max-width: 100%; margin-inline: auto; }
+}
 .project-photo { margin: 28px 0 0; max-width: 420px; }
 .project-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .project-photo figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
-.project-note { color: var(--muted); font-size: 14px; margin-top: 28px; max-width: 60ch; }
 .group + .group { margin-top: 72px; }
-.group-title { font-size: 13px; letter-spacing: .14em; color: var(--muted); margin-bottom: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
+.group-title { font-size: 14px; color: var(--muted); margin-bottom: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
 /* Groups that are events (Raindrop): a real heading and a short explanation */
-.group-title--event { font-size: 24px; letter-spacing: 0; color: var(--text); font-weight: 700; margin-bottom: 10px; }
-.group-about { color: #cfcac1; font-size: 16px; max-width: 70ch; margin: 0 0 24px; }
-.video-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.video-grid--few { grid-template-columns: repeat(3, minmax(0, 340px)); }
+.group-title--event { font-size: 24px; color: var(--text); font-weight: 700; margin-bottom: 10px; }
+.group-about { color: #cfcac1; font-size: 16px; line-height: 1.6; max-width: 56ch; margin: 0 0 24px; }
+/* One grid size on every page, so cards never change size between pages */
+.video-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .vcard { display: grid; gap: 12px; padding: 0; border: 0; background: none; cursor: pointer; text-align: start; }
+.vcard--wide { grid-column: span 2; }
 .vcard-media { position: relative; aspect-ratio: 9 / 16; border-radius: var(--radius); overflow: hidden; background: var(--bg-2); }
+.vcard--wide .vcard-media { aspect-ratio: 9 / 8; }  /* two portrait columns wide, same height */
 .vcard-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1), opacity .3s; }
 .vcard:hover .vcard-media img { transform: scale(1.035); }
 .vcard .play-badge { opacity: 1; top: auto; bottom: 14px; }
-.vcard-title { font-size: 16px; }
-.vcard-dur { color: var(--muted); font-size: 14px; margin-inline-start: 8px; }
+.vcard-title { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; }
+.vcard-dur { color: var(--muted); font-size: 14px; flex: none; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .vcard--wide { grid-column: 1 / -1; }
+  .vcard--wide .vcard-media { aspect-ratio: 16 / 9; }
+}
 
 /* Player */
 .player {
@@ -333,6 +356,9 @@ p { margin: 0; }
 .player-frame { margin: 0; display: grid; gap: 12px; justify-items: center; max-height: 100%; }
 .player video { max-height: calc(100svh - 140px); max-width: min(92vw, 1200px); border-radius: var(--radius); background: #000; }
 .player figcaption { color: var(--muted); font-size: 15px; }
+
+/* Letter-spacing breaks the shape of Hebrew words: none on the Hebrew pages */
+html[lang="he"] .eyebrow { letter-spacing: 0; }
 
 [hidden] { display: none !important; }
 
