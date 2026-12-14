@@ -8,17 +8,16 @@
   /* Language: pages under /en/ set lang="en" and data-root="../" on <html> */
   var EN = document.documentElement.lang === 'en';
   var R = document.documentElement.getAttribute('data-root') || '';
+  var HOME_TITLE = document.title;
   var T = EN ? {
     one: 'one video', many: ' videos', watch: 'Watch: ',
     heroPlay: 'Play background videos', heroPause: 'Pause background videos',
     play: 'Play', pause: 'Pause', menuOpen: 'Open menu', menuClose: 'Close menu',
-    title: 'AUDAX · Barak Avner · AI Content & Advertising',
     sec: { a: 'Animation', s: 'Spec ad', f: 'Short film' }, specNote: 'Self-initiated, not commissioned by the brand.'
   } : {
     one: 'סרטון אחד', many: ' סרטונים', watch: 'צפייה: ',
     heroPlay: 'הפעלת הסרטונים ברקע', heroPause: 'עצירת הסרטונים ברקע',
     play: 'הפעלה', pause: 'עצירה', menuOpen: 'פתיחת תפריט', menuClose: 'סגירת תפריט',
-    title: 'AUDAX · ברק אבנר · תוכן ופרסום ב-AI',
     sec: { a: 'אנימציה', s: 'פרסומת קונספט', f: 'סרט קצר' }, specNote: 'ביוזמתי, לא בהזמנת המותג.'
   };
 
@@ -371,7 +370,7 @@
     shownKey = '';
     project.hidden = true;
     document.body.classList.remove('locked');
-    document.title = T.title;
+    document.title = HOME_TITLE; /* the <title> from the HTML, so the search title lives in one place */
     resumeHero();
     if (lastFocus) lastFocus.focus();
   }
