@@ -1,7 +1,18 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 40,
+  version: 41,
+
+  /* Address of each work page: /work/<slug>/ and /en/work/<slug>/. An id without an entry here is its own slug.
+     Never change a slug after it went live, people and search engines keep the link. */
+  slugs: {
+    nooshka: 'studio-nooshka', runi: 'reichman-university', maison: 'maison-du-miel', shani: 'shani-skin-care',
+    raindrop: 'raindrop-production', legeneral: 'le-general',
+    go: 'go-by-tnuva', loreal: 'loreal-men-expert', rubybay: 'ruby-bay', swim: 'swimwear',
+    ww3: 'world-war-3', site: 'audax-launch-film',
+    'film-aboutme': '30-crisis', 'film-firstday': 'first-day', 'film-statues': 'if-there-had-been-a-camera',
+    'film-garden': 'lizzie-borden', 'film-kitchen': 'almoznino', 'film-football': 'world-cup-2026', 'film-studio': 'the-studio'
+  },
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -102,7 +113,7 @@ window.SITE = {
     },
     {
       /* LED screens for an event (the kfir-prod project). photos: stills shown under the videos */
-      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop', coverImage: 'raindrop-next-card', coverPos: 'center top',
+      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop', coverImage: 'raindrop-next-card', coverPos: 'center top', coverPosPhone: 'center 42%',
       tag: 'הפקת אירועים · מסכי לד',
       about: 'אנימציה למסכי לד באירועים בהפקת Raindrop.',
       /* Each group is one event: title, about and photos per event */

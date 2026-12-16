@@ -22,7 +22,7 @@
   }
 
   var EN = root.lang === 'en';
-  var R = root.getAttribute('data-root') || '';
+  var R = new URL(root.getAttribute('data-root') || '.', location.href).href;
   var OFF = EN ? 'Off' : 'כבוי', ON = EN ? 'On' : 'פעיל';
   var U = EN ? {
     menu: 'Accessibility menu', settings: 'Accessibility settings', close: 'Close accessibility menu',
@@ -89,12 +89,12 @@
   panel.setAttribute('role', 'dialog');
   panel.setAttribute('aria-label', U.settings);
   panel.hidden = true;
-  /* the statement sits next to each language's page: /accessibility.html and /en/accessibility.html */
+  /* /accessibility.html and /en/accessibility.html, absolute because the address changes when a work is open */
   panel.innerHTML =
     '<div class="a11y-head"><span class="a11y-title">' + svg('person') + U.settings + '</span>' +
     '<button class="a11y-close" aria-label="' + U.close + '">' + svg('close') + '</button></div>' +
     '<div class="a11y-grid"></div>' +
-    '<div class="a11y-foot"><a href="accessibility.html">' + U.statement + '</a><kbd dir="ltr">Alt+A</kbd></div>';
+    '<div class="a11y-foot"><a href="' + R + (EN ? 'en/' : '') + 'accessibility.html">' + U.statement + '</a><kbd dir="ltr">Alt+A</kbd></div>';
   var grid = panel.querySelector('.a11y-grid');
 
   function tile(o) {

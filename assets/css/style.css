@@ -534,3 +534,21 @@ html[data-a11y-motion] .reveal { opacity: 1; transform: none; }
 .card:hover .play-badge svg, .card:focus-visible .play-badge svg, .vcard:hover .play-badge svg { fill: var(--bg); }
 .carousel-btn:hover:not(:disabled) { border-color: var(--gold); }
 .carousel-btn:hover:not(:disabled) svg { stroke: var(--gold); }
+
+/* Work pages with an address of their own (/work/<slug>/, made by tools/seo-build.js, 17.12.2026).
+   Same look as the work view that opens over the home page. */
+a.card { color: inherit; text-decoration: none; }
+.work-page { padding-top: calc(var(--header-h) + 40px); }
+.work-page .wrap { max-width: 1120px; }
+.work-page .project-inner { padding-top: 0; padding-bottom: 88px; }
+.work-page .project-head h1 { font-size: clamp(36px, 4.6vw, 64px); line-height: 1.05; text-wrap: balance; }
+.work-page .project-head h1 .logo { display: block; width: calc(var(--w) * 1.3); max-width: 100%; height: auto; }
+.work-back { display: inline-block; color: var(--muted); font-size: 15px; text-decoration: none; margin-bottom: 36px; padding-block: 6px; }
+.work-back:hover { color: var(--gold); }
+.work-page .vcard { margin: 0; cursor: default; align-content: start; }
+.work-page .vcard-media video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+.work-page .section { padding-block: 72px; }
+.work-page .section h2 { font-size: clamp(28px, 3.4vw, 44px); }
+.work-page .contact-links { margin-top: 28px; }
+.client-grid .card-media img { object-position: var(--pos, center); }
+@media (max-width: 520px) { .client-grid .card-media img { object-position: var(--pos-phone, var(--pos, center)); } }

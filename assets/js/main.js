@@ -7,7 +7,11 @@
 
   /* Language: pages under /en/ set lang="en" and data-root="../" on <html> */
   var EN = document.documentElement.lang === 'en';
-  var R = document.documentElement.getAttribute('data-root') || '';
+  /* Opening a work changes the address to /work/<slug>/ without leaving this page, so every path is made absolute first */
+  var R = new URL(document.documentElement.getAttribute('data-root') || '.', location.href).href;
+  var BASE = new URL('.', location.href).pathname;   // '/' or '/en/'
+  document.querySelectorAll('img[src]').forEach(function (i) { if (!i.complete || !i.naturalWidth) i.src = i.src; });
+  document.querySelectorAll('a[href]').forEach(function (a) { if (a.getAttribute('href').charAt(0) !== '#') a.href = a.href; });
   var HOME_TITLE = document.title;
   var T = EN ? {
     one: 'one video', many: ' videos', watch: 'Watch: ',
@@ -205,7 +209,11 @@
       media.appendChild(el('img', { src: poster(p.coverImage), alt: '', loading: 'lazy' }));
     }
     /* p.coverPos (optional): which part of the cover image shows when the card crops it, e.g. 'center bottom' */
-    if (p.coverPos) media.querySelectorAll('img').forEach(function (i) { i.style.objectPosition = p.coverPos; });
+    if (p.coverPos) media.querySelectorAll('img').forEach(function (i) {
+      i.style.setProperty('--pos', p.coverPos);
+      /* p.coverPosPhone (optional): on small cards the logo sits higher, so the cover can move up */
+      if (p.coverPosPhone) i.style.setProperty('--pos-phone', p.coverPosPhone);
+    });
     var name = p.logo ? stripImg(p.logo) : el('span', { class: 'card-name', text: p.name });
     if (p.logo) {
       name.loading = 'lazy';
@@ -213,9 +221,9 @@
       var CARD_FIX = { snips: .93, deel: .82, nooshka: .95, legeneral: .9, sacara: .86 };
       if (CARD_FIX[p.logo]) name.style.setProperty('--k', CARD_FIX[p.logo]);
     }
-    return el('button', {
-      class: 'card reveal' + (p.span ? ' card--span' : '') + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + plural(vids.length),
-      onclick: function () { go('c', p.id); }
+    return el('a', {
+      href: workPath(p.id), class: 'card reveal' + (p.span ? ' card--span' : '') + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + plural(vids.length),
+      onclick: function (e) { openWork(e, p.id); }
     }, [
       media,
       el('div', { class: 'card-body' }, [
@@ -224,13 +232,13 @@
       ])
     ]);
   }
-  /* Every card in every section opens a work page of its own (#/<kind>/<id>), the same way:
+  /* Every card in every section opens a work page of its own (/work/<slug>/), the same way:
      a = animation, s = spec ad, f = short film, c = client (Barak, 11.12.2026) */
-  function specCard(p, kind) {
+  function specCard(p) {
     var vids = allVideos(p);
-    return el('button', {
-      class: 'card reveal' + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + p.tag,
-      onclick: function () { go(kind, p.id); }
+    return el('a', {
+      href: workPath(p.id), class: 'card reveal' + (p.scrim ? ' card--scrim' : ''), 'aria-label': p.name + ', ' + p.tag,
+      onclick: function (e) { openWork(e, p.id); }
     }, [
       el('div', { class: 'card-media' }, [el('img', { src: poster(vids[0].id), alt: '', loading: 'lazy', style: p.coverPos ? 'object-position:' + p.coverPos : null })]),
       el('span', { class: 'play-badge', html: PLAY_SVG }),
@@ -250,21 +258,23 @@
       (p.featured ? $('#clientGrid') : $('#clientGridSmall')).appendChild(clientCard(p, p.featured));
     });
     S.spec.forEach(function (p) {
-      var card = specCard(p, 's');
+      var card = specCard(p);
       if (p.wide) { card.classList.add('card--wide'); $('#specFeature').appendChild(card); }
       else $('#specGrid').appendChild(card);
     });
-    (S.anims || []).forEach(function (p) { $('#animGrid').appendChild(specCard(p, 'a')); });
-    FILMS.forEach(function (p) { $('#filmGrid').appendChild(specCard(p, 'f')); });
+    (S.anims || []).forEach(function (p) { $('#animGrid').appendChild(specCard(p)); });
+    FILMS.forEach(function (p) { $('#filmGrid').appendChild(specCard(p)); });
     S.process.forEach(function (s) {
       $('#processList').appendChild(el('li', { class: 'reveal' }, [el('h3', { text: s.title }), el('p', { text: s.text })]));
     });
   }
 
-  /* ---------- Work page and player, both routed by the hash ----------
-     #/<kind>/<id>          a work page (kind: c client, a animation, s spec ad, f short film)
-     #/<kind>/<id>/v/<vid>  the player above that page
-     #/v/<vid>              the player alone (hero wall)
+  /* ---------- Work page and player, both routed by the address ----------
+     /work/<slug>/           a work page. The same address is also a real page (tools/seo-build.js),
+                             which is what opens on reload, from a shared link or from Google
+     /work/<slug>/#/v/<vid>  the player above that page
+     #/v/<vid>               the player alone (hero wall)
+     #/<kind>/<id>(/v/<vid>) old links, moved to the new address on arrival
      So the phone's back gesture always closes the top layer, and every work has a link to share. */
   var project = $('#project');
   var player = $('#player');
@@ -280,20 +290,37 @@
     if (!hit && kind === 's') hit = LISTS.a.filter(function (x) { return x.id === id; })[0];
     return hit;
   }
-  function go(kind, id) {
-    history.pushState(null, '', '#/' + kind + '/' + id);
+  function slugOf(id) { return (S.slugs && S.slugs[id]) || id; }
+  function workPath(id) { return BASE + 'work/' + slugOf(id) + '/'; }
+  function bySlug(slug) {
+    var hit = null;
+    Object.keys(LISTS).forEach(function (k) {
+      LISTS[k].forEach(function (p) { if (slugOf(p.id) === slug) hit = { kind: k, p: p }; });
+    });
+    return hit;
+  }
+  /* A plain click opens the work over this page; ctrl, shift or middle click open the real page in a new tab */
+  function openWork(e, id) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
+    go(id);
+  }
+  function go(id) {
+    history.pushState(null, '', workPath(id));
     openedInSession = true; autoplay = true;
     route();
     autoplay = false;
   }
   function route() {
     var m = location.hash.match(/^#\/(c|a|s|f)\/([\w-]+)(?:\/v\/([\w-]+))?$/);
+    var old = m && findWork(m[1], m[2]);
+    if (old) history.replaceState(null, '', workPath(old.id) + (m[3] ? '#/v/' + m[3] : ''));
+    var path = location.pathname;
+    var hit = path.indexOf(BASE + 'work/') === 0 && bySlug(path.slice(BASE.length + 5).replace(/\/$/, ''));
     var mv = location.hash.match(/^#\/v\/([\w-]+)$/);
-    var p = m && findWork(m[1], m[2]);
-    if (p) { if (project.hidden || shownKey !== m[1] + '/' + m[2]) showProject(p, m[1]); }
+    if (hit) { if (project.hidden || shownKey !== hit.kind + '/' + hit.p.id) showProject(hit.p, hit.kind); }
     else hideProject();
-    var vid = p ? m[3] : (mv && mv[1]);
-    if (vid) showPlayer(vid); else hidePlayer();
+    if (mv && TITLES[mv[1]]) showPlayer(mv[1]); else hidePlayer();
   }
   function photoEls(list) {
     return (list || []).map(function (ph) {
@@ -335,7 +362,7 @@
     /* Header, the same order everywhere: name (or the client's logo), what it is, one sentence, a small note */
     var title = $('#projectTitle'); title.innerHTML = '';
     if (p.logo && STRIP[p.logo]) title.appendChild(stripImg(p.logo)); else title.textContent = p.name;
-    $('#projectSub').textContent = kind === 'c' ? p.tag : T.sec[kind] + ' · ' + p.tag;
+    $('#projectSub').textContent = kind === 'c' || p.tag === T.sec[kind] ? p.tag : T.sec[kind] + ' · ' + p.tag;
     $('#projectAbout').textContent = (p.about || '') + (p.adarena ? '\u00a0*' : '');
     $('#projectNote').textContent = p.adarena ? '* ' + S.adarenaNote + (p.award ? ' ' + p.award : '') : (kind === 's' ? T.specNote : '');
 
@@ -377,15 +404,14 @@
   }
   function closeProject() {
     if (openedInSession) { openedInSession = false; history.back(); }
-    else { history.replaceState(null, '', location.pathname + location.search); route(); }
+    else { history.replaceState(null, '', BASE); route(); }
   }
   $('[data-close-project]').addEventListener('click', closeProject);
   window.addEventListener('popstate', route);
 
   /* ---------- Player ---------- */
   function openPlayer(id) {
-    var base = location.hash.match(/^#\/(c|a|s|f)\/[\w-]+/);
-    history.pushState(null, '', (base ? base[0] : '#') + '/v/' + id);
+    history.pushState(null, '', location.pathname + '#/v/' + id);
     playerInSession = true;
     route();
   }
@@ -414,8 +440,7 @@
   function closePlayer() {
     if (playerInSession) { playerInSession = false; history.back(); }
     else {
-      var base = location.hash.match(/^#\/(c|a|s|f)\/[\w-]+/);
-      history.replaceState(null, '', base ? base[0] : location.pathname + location.search);
+      history.replaceState(null, '', location.pathname);
       route();
     }
   }
