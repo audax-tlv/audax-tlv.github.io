@@ -552,3 +552,11 @@ a.card { color: inherit; text-decoration: none; }
 .work-page .contact-links { margin-top: 28px; }
 .client-grid .card-media img { object-position: var(--pos, center); }
 @media (max-width: 520px) { .client-grid .card-media img { object-position: var(--pos-phone, var(--pos, center)); } }
+
+/* Shown over a video that did not load (video-error.js) */
+.player-frame { position: relative; }
+.video-error {
+  position: absolute; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  padding: 12px; text-align: center; background: rgba(12, 12, 11, .86); border-radius: var(--radius);
+}
+.video-error p { color: var(--text); font-size: 17px; line-height: 1.4; }
