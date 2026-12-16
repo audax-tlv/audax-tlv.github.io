@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://audaxtlv.com/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/"/>
@@ -17,336 +17,1216 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/snips/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/snips/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-1.webp</video:thumbnail_loc>
+      <video:title>Snips · המעלית</video:title>
+      <video:description>סדרת פרסומות לאפליקציית הסטרימינג Snips: סיפורים שלמים בתוך דקה, בדיוק כמו המוצר.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-1.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-2.webp</video:thumbnail_loc>
+      <video:title>Snips · רגע קטן בשירותים</video:title>
+      <video:description>סדרת פרסומות לאפליקציית הסטרימינג Snips: סיפורים שלמים בתוך דקה, בדיוק כמו המוצר.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-2.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-3.webp</video:thumbnail_loc>
+      <video:title>Snips · סיפורים גדולים</video:title>
+      <video:description>סדרת פרסומות לאפליקציית הסטרימינג Snips: סיפורים שלמים בתוך דקה, בדיוק כמו המוצר.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-3.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/particle/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/particle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/particle/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-gravite.webp</video:thumbnail_loc>
+      <video:title>Particle · Gravité · בושם</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-gravite.mp4</video:content_loc>
+      <video:duration>43</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-scent.webp</video:thumbnail_loc>
+      <video:title>Particle · Gravité · הבושם מקרוב</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-scent.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-iefc.webp</video:thumbnail_loc>
+      <video:title>Particle · קרם מיצוק לעיניים</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-iefc.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-barber.webp</video:thumbnail_loc>
+      <video:title>Particle · סרום נגד שיבה · המספרה</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-barber.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-podcast.webp</video:thumbnail_loc>
+      <video:title>Particle · סרום נגד שיבה · פודקאסט</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-podcast.mp4</video:content_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-facecream.webp</video:thumbnail_loc>
+      <video:title>Particle · 6 סיבות · קרם פנים</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-facecream.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-shampoo.webp</video:thumbnail_loc>
+      <video:title>Particle · 5 סיבות · שמפו</video:title>
+      <video:description>פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-shampoo.mp4</video:content_loc>
+      <video:duration>51</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/studio-nooshka/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/studio-nooshka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/studio-nooshka/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/nooshka-1.webp</video:thumbnail_loc>
+      <video:title>Studio Nooshka · Dual Collection</video:title>
+      <video:description>סרטים ל-Studio Nooshka, סטודיו לרהיטי בוטיק: השקת קולקציית Dual, מהעץ הגולמי בנגרייה ועד הרהיט בבית, וסרטון לסדרת התמונות לבית.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/nooshka-1.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-10-15T13:47:44+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/nooshka-2.webp</video:thumbnail_loc>
+      <video:title>Studio Nooshka · סדרת התמונות לבית</video:title>
+      <video:description>סרטים ל-Studio Nooshka, סטודיו לרהיטי בוטיק: השקת קולקציית Dual, מהעץ הגולמי בנגרייה ועד הרהיט בבית, וסרטון לסדרת התמונות לבית.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/nooshka-2.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-11-17T15:51:06+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/reichman-university/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/reichman-university/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/reichman-university/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/runi-1.webp</video:thumbnail_loc>
+      <video:title>Reichman University · לימודי תואר ראשון</video:title>
+      <video:description>פרסומת לתואר ראשון באוניברסיטת רייכמן.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/runi-1.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/maison-du-miel/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/maison-du-miel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/maison-du-miel/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/maison-marie.webp</video:thumbnail_loc>
+      <video:title>Maison du Miel · Marie Poudrée</video:title>
+      <video:description>סרטי מותג לבית הבשמים Maison du Miel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/maison-marie.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-11-03T19:12:17+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/maison-newton.webp</video:thumbnail_loc>
+      <video:title>Maison du Miel · Loi de Newton</video:title>
+      <video:description>סרטי מותג לבית הבשמים Maison du Miel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/maison-newton.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-11-05T18:50:10+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/sacara/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/sacara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/sacara/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-1.webp</video:thumbnail_loc>
+      <video:title>SACARA N°15</video:title>
+      <video:description>סדרת סרטוני מוצר לבשמים של SACARA.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-1.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-2.webp</video:thumbnail_loc>
+      <video:title>SACARA N°69</video:title>
+      <video:description>סדרת סרטוני מוצר לבשמים של SACARA.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-2.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-3.webp</video:thumbnail_loc>
+      <video:title>SACARA N°45</video:title>
+      <video:description>סדרת סרטוני מוצר לבשמים של SACARA.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-3.mp4</video:content_loc>
+      <video:duration>17</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/shani-skin-care/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/shani-skin-care/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/shani-skin-care/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/shani-1.webp</video:thumbnail_loc>
+      <video:title>Shani Skin Care</video:title>
+      <video:description>סרטונים ל-Shani Skin Care, קליניקה לטיפולי פנים וטיפוח העור.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/shani-1.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-11-03T19:12:17+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/shani-2.webp</video:thumbnail_loc>
+      <video:title>Shani Skin Care · Skin Makeover Game</video:title>
+      <video:description>סרטונים ל-Shani Skin Care, קליניקה לטיפולי פנים וטיפוח העור.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/shani-2.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-11-17T15:51:06+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/raindrop-production/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/raindrop-production/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/raindrop-production/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-5.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · המסך המרכזי</video:title>
+      <video:description>ערב לפצועות ופצועי צה&quot;ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-5.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-6.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · מסך צד</video:title>
+      <video:description>ערב לפצועות ופצועי צה&quot;ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-6.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-7.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · קובייה</video:title>
+      <video:description>ערב לפצועות ופצועי צה&quot;ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-7.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-8.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · מסך צד עם סרטון</video:title>
+      <video:description>ערב לפצועות ופצועי צה&quot;ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-8.mp4</video:content_loc>
+      <video:duration>170</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-1.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · שלושת המסכים</video:title>
+      <video:description>אירוע של FIDF לפצועי ופצועות צה&quot;ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-2.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · המסך המרכזי עם הסרטון</video:title>
+      <video:description>אירוע של FIDF לפצועי ופצועות צה&quot;ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-2.mp4</video:content_loc>
+      <video:duration>214</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-3.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · מסך צד · FIDF</video:title>
+      <video:description>אירוע של FIDF לפצועי ופצועות צה&quot;ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-4.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · מסך צד · האגודה למען החייל</video:title>
+      <video:description>אירוע של FIDF לפצועי ופצועות צה&quot;ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/deel/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/deel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/deel/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/deel-1.webp</video:thumbnail_loc>
+      <video:title>Deel</video:title>
+      <video:description>פרסומת לפלטפורמת ה-HR הגלובלית Deel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/deel-1.mp4</video:content_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/le-general/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/le-general/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/le-general/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/legeneral-1.webp</video:thumbnail_loc>
+      <video:title>Le Général · Beyond the Sea</video:title>
+      <video:description>סרטי תדמית לפרויקט המגורים Le Général.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/legeneral-1.mp4</video:content_loc>
+      <video:duration>47</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/legeneral-2.webp</video:thumbnail_loc>
+      <video:title>Le Général · Above the City</video:title>
+      <video:description>סרטי תדמית לפרויקט המגורים Le Général.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/legeneral-2.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/world-war-3/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/world-war-3/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/world-war-3/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-ww3.webp</video:thumbnail_loc>
+      <video:title>מלחמת העולם השלישית?</video:title>
+      <video:description>פרק 2 בסדרה &quot;מחשבות לפני השינה&quot;: האם אנחנו כבר במלחמת העולם השלישית? אנימציית קולאז' בסגנון VOX.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-ww3.mp4</video:content_loc>
+      <video:duration>86</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/casio/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/casio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/casio/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-casio.webp</video:thumbnail_loc>
+      <video:title>Casio · Seven Lines</video:title>
+      <video:description>סרט מותג ביוזמתי לשעון הקלאסי של Casio.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-casio.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-11T01:47:27+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/cover/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/cover/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/cover/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-cover.webp</video:thumbnail_loc>
+      <video:title>Cover</video:title>
+      <video:description>סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-cover.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/audax-launch-film/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/audax-launch-film/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/audax-launch-film/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-site.webp</video:thumbnail_loc>
+      <video:title>AUDAX</video:title>
+      <video:description>סרטון ההשקה של האתר הזה: נקודה צהובה שמובילה בין העבודות באנימציה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-site.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/go-by-tnuva/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/go-by-tnuva/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/go-by-tnuva/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-go.webp</video:thumbnail_loc>
+      <video:title>GO by Tnuva</video:title>
+      <video:description>פרסומת למשקה החלבון GO של תנובה, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-go.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/loreal-men-expert/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/loreal-men-expert/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/loreal-men-expert/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-loreal.webp</video:thumbnail_loc>
+      <video:title>L'Oréal Men Expert</video:title>
+      <video:description>פרסומת לדאודורנט L'Oréal Men Expert, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-loreal.mp4</video:content_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/bali/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/bali/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/bali/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-bali.webp</video:thumbnail_loc>
+      <video:title>Bali</video:title>
+      <video:description>פרסומת למשקה הקוקוס Bali, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-bali.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/ruby-bay/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/ruby-bay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/ruby-bay/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-rubybay.webp</video:thumbnail_loc>
+      <video:title>Ruby Bay</video:title>
+      <video:description>פרסומת למותג האופנה Ruby Bay, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-rubybay.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/audi-adidas/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/audi-adidas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/audi-adidas/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-audi-adidas.webp</video:thumbnail_loc>
+      <video:title>Audi × Adidas</video:title>
+      <video:description>פרסומת לשיתוף של Audi ו-Adidas בעולם הפורמולה 1, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-audi-adidas.mp4</video:content_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/knife/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/knife/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/knife/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-knife.webp</video:thumbnail_loc>
+      <video:title>Knife</video:title>
+      <video:description>פרסומת לסכין שף, שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-knife.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/swimwear/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/swimwear/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/swimwear/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-1.webp</video:thumbnail_loc>
+      <video:title>Swimwear 01</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-1.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-2.webp</video:thumbnail_loc>
+      <video:title>Swimwear 02</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-2.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-3.webp</video:thumbnail_loc>
+      <video:title>Swimwear 03</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-3.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-4.webp</video:thumbnail_loc>
+      <video:title>Swimwear 04</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-4.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-5.webp</video:thumbnail_loc>
+      <video:title>Swimwear 05</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-5.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-6.webp</video:thumbnail_loc>
+      <video:title>Swimwear 06</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-6.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-7.webp</video:thumbnail_loc>
+      <video:title>Swimwear 07</video:title>
+      <video:description>שבעה סרטונים קצרים לקולקציית בגדי ים, שנוצרו כולם ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-7.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/30-crisis/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/30-crisis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/30-crisis/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-aboutme.webp</video:thumbnail_loc>
+      <video:title>משבר גיל 30</video:title>
+      <video:description>פרק 1 בסדרה &quot;מחשבות לפני השינה&quot;: עשור שלם, מהצבא ועד גיל 30, בסיפור אישי.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-aboutme.mp4</video:content_loc>
+      <video:duration>73</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/first-day/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/first-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/first-day/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-firstday.webp</video:thumbnail_loc>
+      <video:title>היום הראשון</video:title>
+      <video:description>פרק פיילוט לסדרת דרמה שנוצר כולו ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-firstday.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/if-there-had-been-a-camera/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/if-there-had-been-a-camera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/if-there-had-been-a-camera/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-statues.webp</video:thumbnail_loc>
+      <video:title>אילו הייתה מצלמה</video:title>
+      <video:description>יצירות מופת מוכרות מהעבר, כאילו מישהו צילם אותן בזמן שנוצרו.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-statues.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/lizzie-borden/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/lizzie-borden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/lizzie-borden/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-garden.webp</video:thumbnail_loc>
+      <video:title>ליזי בורדן</video:title>
+      <video:description>אומאז' לסדרה &quot;מפלצת: ליזי בורדן&quot; של נטפליקס, בסצנה שנוצרה כולה ב-AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-garden.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/almoznino/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/almoznino/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/almoznino/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-kitchen.webp</video:thumbnail_loc>
+      <video:title>אלמוזנינו מקררים</video:title>
+      <video:description>מערכון קומי שנוצר כולו ב-AI, ובנוי על קטע אמיתי מתוך &quot;בגג של יצחקי&quot;, פרק 31.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-kitchen.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/world-cup-2026/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/world-cup-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/world-cup-2026/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-football.webp</video:thumbnail_loc>
+      <video:title>מונדיאל 2026</video:title>
+      <video:description>סרטון קצר על המשחק בין נבחרת צרפת לנבחרת ספרד במונדיאל 2026, והסוף שכל ישראלי היה רוצה.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-football.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/work/the-studio/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/the-studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/the-studio/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-studio.webp</video:thumbnail_loc>
+      <video:title>הסטודיו</video:title>
+      <video:description>הכירו את הצוות של הסטודיו שלי.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-studio.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/snips/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/snips/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/snips/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-1.webp</video:thumbnail_loc>
+      <video:title>Snips · The Elevator</video:title>
+      <video:description>A series of ads for the Snips streaming app: complete stories in under a minute, just like the product.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-1.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-2.webp</video:thumbnail_loc>
+      <video:title>Snips · A Small Moment in the Restroom</video:title>
+      <video:description>A series of ads for the Snips streaming app: complete stories in under a minute, just like the product.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-2.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/snips-3.webp</video:thumbnail_loc>
+      <video:title>Snips · Big Stories</video:title>
+      <video:description>A series of ads for the Snips streaming app: complete stories in under a minute, just like the product.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/snips-3.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/particle/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/particle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/particle/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-gravite.webp</video:thumbnail_loc>
+      <video:title>Particle · Gravité · Fragrance</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-gravite.mp4</video:content_loc>
+      <video:duration>43</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-scent.webp</video:thumbnail_loc>
+      <video:title>Particle · Gravité · Fragrance Close-Up</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-scent.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-iefc.webp</video:thumbnail_loc>
+      <video:title>Particle · Instant Eye Firming Cream</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-iefc.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-barber.webp</video:thumbnail_loc>
+      <video:title>Particle · Anti-Gray Serum · The Barbershop</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-barber.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-podcast.webp</video:thumbnail_loc>
+      <video:title>Particle · Anti-Gray Serum · Podcast</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-podcast.mp4</video:content_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-facecream.webp</video:thumbnail_loc>
+      <video:title>Particle · 6 Reasons · Face Cream</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-facecream.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/particle-shampoo.webp</video:thumbnail_loc>
+      <video:title>Particle · 5 Reasons · Shampoo</video:title>
+      <video:description>Product ads, a fragrance campaign and UGC videos for the American grooming brand Particle.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/particle-shampoo.mp4</video:content_loc>
+      <video:duration>51</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/studio-nooshka/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/studio-nooshka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/studio-nooshka/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/nooshka-1.webp</video:thumbnail_loc>
+      <video:title>Studio Nooshka · Dual Collection</video:title>
+      <video:description>Films for Studio Nooshka, a boutique furniture studio: the launch of the Dual collection, from raw timber in the workshop to the finished piece at home, and a video for its series of art prints for the home.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/nooshka-1.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-10-15T13:47:44+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/nooshka-2.webp</video:thumbnail_loc>
+      <video:title>Studio Nooshka · Art Prints for the Home</video:title>
+      <video:description>Films for Studio Nooshka, a boutique furniture studio: the launch of the Dual collection, from raw timber in the workshop to the finished piece at home, and a video for its series of art prints for the home.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/nooshka-2.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-11-17T15:51:06+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/reichman-university/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/reichman-university/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/reichman-university/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/runi-1.webp</video:thumbnail_loc>
+      <video:title>Reichman University · Undergraduate Studies</video:title>
+      <video:description>An ad for undergraduate studies at Reichman University.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/runi-1.mp4</video:content_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/maison-du-miel/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/maison-du-miel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/maison-du-miel/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/maison-marie.webp</video:thumbnail_loc>
+      <video:title>Maison du Miel · Marie Poudrée</video:title>
+      <video:description>Brand films for the perfume house Maison du Miel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/maison-marie.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-11-03T19:12:17+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/maison-newton.webp</video:thumbnail_loc>
+      <video:title>Maison du Miel · Loi de Newton</video:title>
+      <video:description>Brand films for the perfume house Maison du Miel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/maison-newton.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-11-05T18:50:10+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/sacara/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/sacara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/sacara/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-1.webp</video:thumbnail_loc>
+      <video:title>SACARA N°15</video:title>
+      <video:description>A series of product videos for SACARA fragrances.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-1.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-2.webp</video:thumbnail_loc>
+      <video:title>SACARA N°69</video:title>
+      <video:description>A series of product videos for SACARA fragrances.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-2.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/sacara-3.webp</video:thumbnail_loc>
+      <video:title>SACARA N°45</video:title>
+      <video:description>A series of product videos for SACARA fragrances.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/sacara-3.mp4</video:content_loc>
+      <video:duration>17</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/shani-skin-care/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/shani-skin-care/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/shani-skin-care/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/shani-1.webp</video:thumbnail_loc>
+      <video:title>Shani Skin Care</video:title>
+      <video:description>Videos for Shani Skin Care, a facial treatment and skin care clinic.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/shani-1.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-11-03T19:12:17+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/shani-2.webp</video:thumbnail_loc>
+      <video:title>Shani Skin Care · Skin Makeover Game</video:title>
+      <video:description>Videos for Shani Skin Care, a facial treatment and skin care clinic.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/shani-2.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-11-17T15:51:06+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/raindrop-production/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/raindrop-production/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/raindrop-production/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-5.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Center screen</video:title>
+      <video:description>An evening for wounded IDF and security forces soldiers at Pais Arena, Jerusalem: the center tower, side screens and cubes in a 50-second loop, and a side screen version with a film.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-5.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-6.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Side screen</video:title>
+      <video:description>An evening for wounded IDF and security forces soldiers at Pais Arena, Jerusalem: the center tower, side screens and cubes in a 50-second loop, and a side screen version with a film.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-6.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-7.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Cube</video:title>
+      <video:description>An evening for wounded IDF and security forces soldiers at Pais Arena, Jerusalem: the center tower, side screens and cubes in a 50-second loop, and a side screen version with a film.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-7.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-8.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Side screen with film</video:title>
+      <video:description>An evening for wounded IDF and security forces soldiers at Pais Arena, Jerusalem: the center tower, side screens and cubes in a 50-second loop, and a side screen version with a film.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-8.mp4</video:content_loc>
+      <video:duration>170</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-1.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · All three screens</video:title>
+      <video:description>An FIDF event for wounded IDF soldiers. An existing design came to life: a center screen and two side screens in a 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-2.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Center screen with the film</video:title>
+      <video:description>An FIDF event for wounded IDF soldiers. An existing design came to life: a center screen and two side screens in a 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-2.mp4</video:content_loc>
+      <video:duration>214</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-3.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Side screen · FIDF</video:title>
+      <video:description>An FIDF event for wounded IDF soldiers. An existing design came to life: a center screen and two side screens in a 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/raindrop-4.webp</video:thumbnail_loc>
+      <video:title>Raindrop Production · Side screen · Association for the Wellbeing of Israel’s Soldiers</video:title>
+      <video:description>An FIDF event for wounded IDF soldiers. An existing design came to life: a center screen and two side screens in a 30-second loop, with a waving flag, a light sweep across the title and gentle motion in every layer.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/raindrop-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-02T17:42:51+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/deel/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/deel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/deel/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/deel-1.webp</video:thumbnail_loc>
+      <video:title>Deel</video:title>
+      <video:description>An ad for the global HR platform Deel.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/deel-1.mp4</video:content_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/le-general/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/le-general/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/le-general/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/legeneral-1.webp</video:thumbnail_loc>
+      <video:title>Le Général · Beyond the Sea</video:title>
+      <video:description>Brand films for the Le Général residential project.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/legeneral-1.mp4</video:content_loc>
+      <video:duration>47</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/legeneral-2.webp</video:thumbnail_loc>
+      <video:title>Le Général · Above the City</video:title>
+      <video:description>Brand films for the Le Général residential project.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/legeneral-2.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/world-war-3/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/world-war-3/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/world-war-3/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-ww3.webp</video:thumbnail_loc>
+      <video:title>World War III?</video:title>
+      <video:description>Episode 2 of the series Thoughts Before Sleep: are we already in World War III? A VOX-style collage animation.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-ww3.mp4</video:content_loc>
+      <video:duration>86</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/casio/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/casio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/casio/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-casio.webp</video:thumbnail_loc>
+      <video:title>Casio · Seven Lines</video:title>
+      <video:description>A self-initiated brand film for the classic Casio watch.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-casio.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-11T01:47:27+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/cover/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/cover/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/cover/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-cover.webp</video:thumbnail_loc>
+      <video:title>Cover</video:title>
+      <video:description>An animated promo for the Cover app, which brings pensions, savings and insurance into one place. Made entirely with AI, voiceover included, on my own initiative and not commissioned by the brand.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-cover.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/audax-launch-film/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/audax-launch-film/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/audax-launch-film/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/anim-site.webp</video:thumbnail_loc>
+      <video:title>AUDAX</video:title>
+      <video:description>The launch film for this website: a yellow dot guiding you through the work, in animation.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/anim-site.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-09T16:17:11+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/go-by-tnuva/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/go-by-tnuva/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/go-by-tnuva/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-go.webp</video:thumbnail_loc>
+      <video:title>GO by Tnuva</video:title>
+      <video:description>An ad for the GO protein drink by Tnuva, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-go.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/loreal-men-expert/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/loreal-men-expert/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/loreal-men-expert/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-loreal.webp</video:thumbnail_loc>
+      <video:title>L'Oréal Men Expert</video:title>
+      <video:description>An ad for L’Oréal Men Expert deodorant, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-loreal.mp4</video:content_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/bali/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/bali/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/bali/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-bali.webp</video:thumbnail_loc>
+      <video:title>Bali</video:title>
+      <video:description>An ad for the Bali coconut drink, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-bali.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/ruby-bay/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/ruby-bay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/ruby-bay/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-rubybay.webp</video:thumbnail_loc>
+      <video:title>Ruby Bay</video:title>
+      <video:description>An ad for the fashion brand Ruby Bay, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-rubybay.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/audi-adidas/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/audi-adidas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/audi-adidas/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-audi-adidas.webp</video:thumbnail_loc>
+      <video:title>Audi × Adidas</video:title>
+      <video:description>An ad for the Audi and Adidas Formula 1 partnership, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-audi-adidas.mp4</video:content_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/knife/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/knife/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/knife/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-knife.webp</video:thumbnail_loc>
+      <video:title>Knife</video:title>
+      <video:description>An ad for a chef’s knife, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-knife.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/swimwear/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/swimwear/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/swimwear/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-1.webp</video:thumbnail_loc>
+      <video:title>Swimwear 01</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-1.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-2.webp</video:thumbnail_loc>
+      <video:title>Swimwear 02</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-2.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-3.webp</video:thumbnail_loc>
+      <video:title>Swimwear 03</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-3.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-4.webp</video:thumbnail_loc>
+      <video:title>Swimwear 04</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-4.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-5.webp</video:thumbnail_loc>
+      <video:title>Swimwear 05</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-5.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-6.webp</video:thumbnail_loc>
+      <video:title>Swimwear 06</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-6.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/spec-swim-7.webp</video:thumbnail_loc>
+      <video:title>Swimwear 07</video:title>
+      <video:description>Seven short videos for a swimwear collection, all made with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/spec-swim-7.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/30-crisis/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/30-crisis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/30-crisis/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-aboutme.webp</video:thumbnail_loc>
+      <video:title>The 30 Crisis</video:title>
+      <video:description>Episode 1 of the series Thoughts Before Sleep: a whole decade, from the army to turning 30, as a personal story.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-aboutme.mp4</video:content_loc>
+      <video:duration>73</video:duration>
+      <video:publication_date>2026-12-02T17:39:03+02:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/first-day/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/first-day/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/first-day/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-firstday.webp</video:thumbnail_loc>
+      <video:title>First Day</video:title>
+      <video:description>A pilot episode for a drama series, made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-firstday.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/if-there-had-been-a-camera/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/if-there-had-been-a-camera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/if-there-had-been-a-camera/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-statues.webp</video:thumbnail_loc>
+      <video:title>If There Had Been a Camera</video:title>
+      <video:description>Famous masterpieces from the past, as if someone had filmed them as they were made.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-statues.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/lizzie-borden/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/lizzie-borden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/lizzie-borden/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-garden.webp</video:thumbnail_loc>
+      <video:title>Lizzie Borden</video:title>
+      <video:description>A homage to Netflix’s series Monster: The Lizzie Borden Story, in a scene made entirely with AI.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-garden.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/almoznino/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/almoznino/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/almoznino/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-kitchen.webp</video:thumbnail_loc>
+      <video:title>Almoznino Refrigerators</video:title>
+      <video:description>A comedy sketch made entirely with AI, based on a real scene from episode 31 of the Israeli show BaGag Shel Yitzhaki.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-kitchen.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/world-cup-2026/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/world-cup-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/world-cup-2026/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-football.webp</video:thumbnail_loc>
+      <video:title>World Cup 2026</video:title>
+      <video:description>A short video about the France vs. Spain match at the 2026 World Cup, with the ending every Israeli would have wanted.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-football.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/en/work/the-studio/</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://audaxtlv.com/work/the-studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://audaxtlv.com/en/work/the-studio/"/>
     <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://audaxtlv.com/media/posters/film-studio.webp</video:thumbnail_loc>
+      <video:title>The Studio</video:title>
+      <video:description>Meet my studio team.</video:description>
+      <video:content_loc>https://audaxtlv.com/media/videos/film-studio.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-10-13T15:04:47+03:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://audaxtlv.com/accessibility.html</loc>
