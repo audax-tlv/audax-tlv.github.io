@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 39,
+  version: 40,
 
   contact: {
     whatsapp: '972546984986',   // international format: no +, no leading 0, no dashes
@@ -13,30 +13,32 @@ window.SITE = {
   hero: ['sacara-2', 'snips-1', 'nooshka-1', 'particle-gravite', 'legeneral-1', 'spec-knife',
          'snips-3', 'particle-scent', 'sacara-3', 'spec-bali', 'film-garden', 'spec-go'],
 
-  /* Footnote for clients marked adarena: true (made to the client's real brief in an AdArena competition) */
+  /* Footnote for clients marked adarena: true (made to the client's real brief in an AdArena competition).
+     award (optional, per client): a result in that competition, added after the note */
   adarenaNote: 'הסרטונים נעשו לפי בריף אמיתי ועבור הלקוח עצמו, במסגרת תחרות בפלטפורמת AdArena.',
 
   /* Client projects, in display order. featured: true = big card. */
   clients: [
     {
       id: 'snips', name: 'Snips', logo: 'snips', adarena: true,
-      tag: 'אפליקציית סדרות קצרות',
+      tag: 'אפליקציית סטרימינג לסדרות קצרות',
+      award: '"המעלית" זכה במקום ה-2 ו"סיפורים גדולים" במקום ה-4.',
       about: 'סדרת פרסומות לאפליקציית הסטרימינג Snips: סיפורים שלמים בתוך דקה, בדיוק כמו המוצר.',
       groups: [{ videos: [
-        { id: 'snips-1', title: 'החתונה' },
-        { id: 'snips-2', title: 'המשרד' },
+        { id: 'snips-1', title: 'המעלית' },
+        { id: 'snips-2', title: 'רגע קטן בשירותים' },
         { id: 'snips-3', title: 'סיפורים גדולים' }
       ]}]
     },
     {
       id: 'particle', name: 'Particle', logo: 'particle',
-      tag: 'טיפוח לגברים',
+      tag: 'טיפוח לגבר',
       cover: ['particle-gravite', 'particle-scent', 'particle-barber'],
       about: 'פרסומות מוצר, קמפיין בושם וסרטוני UGC למותג הטיפוח האמריקאי Particle.',
       groups: [
         { videos: [
           { id: 'particle-gravite', title: 'Gravité · בושם' },
-          { id: 'particle-scent', title: 'Gravité · תווי ריח' },
+          { id: 'particle-scent', title: 'Gravité · הבושם מקרוב' },
           { id: 'particle-iefc', title: 'קרם מיצוק לעיניים' },
           { id: 'particle-barber', title: 'סרום נגד שיבה · המספרה' },
           { id: 'particle-podcast', title: 'סרום נגד שיבה · פודקאסט' }
@@ -51,15 +53,16 @@ window.SITE = {
       id: 'nooshka', name: 'Studio Nooshka', logo: 'nooshka',
       coverImage: 'nooshka-wide',
       tag: 'סטודיו לרהיטי בוטיק',
-      about: 'סרטים ל-Studio Nooshka, סטודיו לרהיטי בוטיק: השקת קולקציית Dual, מהעץ הגולמי בנגרייה ועד הרהיט בבית, וסרט תדמית לסטודיו.',
+      about: 'סרטים ל-Studio Nooshka, סטודיו לרהיטי בוטיק: השקת קולקציית Dual, מהעץ הגולמי בנגרייה ועד הרהיט בבית, וסרטון לסדרת התמונות לבית.',
       groups: [{ videos: [
         { id: 'nooshka-1', title: 'Dual Collection' },
-        { id: 'nooshka-2', title: 'Studio Nooshka' }
+        { id: 'nooshka-2', title: 'סדרת התמונות לבית' }
       ]}]
     },
     {
       id: 'runi', name: 'Reichman University', logo: 'runi', adarena: true,
       tag: 'אקדמיה',
+      award: 'הסרטון זכה במקום ה-8.',
       about: 'פרסומת לתואר ראשון באוניברסיטת רייכמן.',
       groups: [{ videos: [
         { id: 'runi-1', title: 'לימודי תואר ראשון' }
@@ -83,9 +86,9 @@ window.SITE = {
       tag: 'בשמים',
       about: 'סדרת סרטוני מוצר לבשמים של SACARA.',
       groups: [{ videos: [
-        { id: 'sacara-1', title: 'SACARA 01' },
-        { id: 'sacara-2', title: 'SACARA 02' },
-        { id: 'sacara-3', title: 'SACARA 03' }
+        { id: 'sacara-1', title: 'SACARA N°15' },
+        { id: 'sacara-2', title: 'SACARA N°69' },
+        { id: 'sacara-3', title: 'SACARA N°45' }
       ]}]
     },
     {
@@ -99,11 +102,19 @@ window.SITE = {
     },
     {
       /* LED screens for an event (the kfir-prod project). photos: stills shown under the videos */
-      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop', coverImage: 'raindrop-card',
+      id: 'raindrop', name: 'Raindrop Production', logo: 'raindrop', coverImage: 'raindrop-next-card', coverPos: 'center top',
       tag: 'הפקת אירועים · מסכי לד',
-      about: 'אנימציה למסכי לד באירועים בהפקת Raindrop: מסכים מרכזיים, מסכי צד וקוביות שמתנגנים יחד בלופ חלק, בלי שהטקסט מאבד חדות על הלד.',
+      about: 'אנימציה למסכי לד באירועים בהפקת Raindrop.',
       /* Each group is one event: title, about and photos per event */
       groups: [
+        { title: 'NEXT · פיס ארנה ירושלים',
+          about: 'ערב לפצועות ופצועי צה"ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.',
+          videos: [
+            { id: 'raindrop-5', title: 'המסך המרכזי' },
+            { id: 'raindrop-6', title: 'מסך צד' },
+            { id: 'raindrop-7', title: 'קובייה' },
+            { id: 'raindrop-8', title: 'מסך צד עם סרטון' }
+          ] },
         { title: 'יום הסידורים · FIDF',
           about: 'אירוע של FIDF לפצועי ופצועות צה"ל. עיצוב קיים קיבל חיים: מסך מרכזי ושני מסכי צד בלופ של 30 שניות, עם דגל מתנופף, ברק שעובר על הכותרת ותנועה עדינה בכל שכבה.',
           videos: [
@@ -112,15 +123,7 @@ window.SITE = {
             { id: 'raindrop-3', title: 'מסך צד · FIDF' },
             { id: 'raindrop-4', title: 'מסך צד · האגודה למען החייל' }
           ],
-          photos: [{ src: 'raindrop-live', caption: 'המסכים באולם, לפני תחילת האירוע' }] },
-        { title: 'NEXT · פיס ארנה ירושלים',
-          about: 'ערב לפצועות ופצועי צה"ל וכוחות הביטחון בפיס ארנה בירושלים: המגדל המרכזי, מסכי הצד והקוביות בלופ של 50 שניות, ומסך הצד גם בגרסה עם סרטון.',
-          videos: [
-            { id: 'raindrop-5', title: 'המסך המרכזי' },
-            { id: 'raindrop-6', title: 'מסך צד' },
-            { id: 'raindrop-7', title: 'קובייה' },
-            { id: 'raindrop-8', title: 'מסך צד עם סרטון' }
-          ] }
+          photos: [{ src: 'raindrop-live', caption: 'המסכים באולם' }] }
       ]
     },
     {
@@ -163,26 +166,26 @@ window.SITE = {
   /* Animation: promo and brand films made fully with AI (section 03). Same card shape as spec.
      Order = right to left on screen. */
   anims: [
-    { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX', about: 'פרק 2 בסדרה "מחשבות לפני השינה": האם אנחנו כבר במלחמת העולם השלישית? אנימציית קולאז\' בסגנון VOX, שנבנתה כולה בקוד.',
+    { id: 'ww3', name: 'מלחמת העולם השלישית?', scrim: true, tag: 'אנימציה בסגנון VOX', about: 'פרק 2 בסדרה "מחשבות לפני השינה": האם אנחנו כבר במלחמת העולם השלישית? אנימציית קולאז\' בסגנון VOX.',
       groups: [{ videos: [{ id: 'anim-ww3', title: 'מלחמת העולם השלישית?' }] }] },
-    { id: 'casio', name: 'Casio', tag: 'Seven Lines · סרט מותג באנימציה', about: 'סרט מותג ביוזמתי לשעון הקלאסי של Casio: שבעה קווים של תצוגה דיגיטלית, וכל השאר זה אתה.',
+    { id: 'casio', name: 'Casio', tag: 'סרט מותג באנימציה', about: 'סרט מותג ביוזמתי לשעון הקלאסי של Casio.',
       groups: [{ videos: [{ id: 'anim-casio', title: 'Casio · Seven Lines' }] }] },
     { id: 'cover', name: 'Cover', tag: 'פרומו באנימציה', coverPos: 'center top',
       about: 'סרטון פרומו באנימציה לאפליקציה Cover, שמרכזת פנסיה, חסכונות וביטוחים במקום אחד. נעשה כולו ב-AI, כולל הקריינות, ביוזמתי ולא לבקשת הלקוח.',
       groups: [{ videos: [{ id: 'anim-cover', title: 'Cover' }] }] },
-    { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש', about: 'סרטון ההשקה של האתר הזה: נקודה צהובה שמובילה בין העבודות, באנימציה בקוד ובקריינות של הקול שלי.',
+    { id: 'site', name: 'AUDAX', tag: 'סרטון השקה לאתר החדש', about: 'סרטון ההשקה של האתר הזה: נקודה צהובה שמובילה בין העבודות באנימציה.',
       groups: [{ videos: [{ id: 'anim-site', title: 'AUDAX' }] }] }
   ],
 
   /* Short films and personal work. Order = right to left on screen. */
   films: [
     { id: 'film-aboutme', title: 'משבר גיל 30', tag: 'סיכום העשור שלי, מהצבא ועד היום', about: 'פרק 1 בסדרה "מחשבות לפני השינה": עשור שלם, מהצבא ועד גיל 30, בסיפור אישי.' },
-    { id: 'film-firstday', title: 'היום הראשון', tag: 'פרק פיילוט', about: 'פרק פיילוט לסדרה דרמטית, שנוצר כולו ב-AI.' },
+    { id: 'film-firstday', title: 'היום הראשון', tag: 'פרק פיילוט', about: 'פרק פיילוט לסדרת דרמה שנוצר כולו ב-AI.' },
     { id: 'film-statues', title: 'אילו הייתה מצלמה', tag: 'יצירות מופת מהעבר, כאילו צולמו בזמן אמת', about: 'יצירות מופת מוכרות מהעבר, כאילו מישהו צילם אותן בזמן שנוצרו.' },
     { id: 'film-garden', title: 'ליזי בורדן', tag: "אומאז' לסדרה 'מפלצת: ליזי בורדן' של נטפליקס", about: 'אומאז\' לסדרה "מפלצת: ליזי בורדן" של נטפליקס, בסצנה שנוצרה כולה ב-AI.' },
-    { id: 'film-kitchen', title: 'אלמוזנינו מקררים', tag: 'מערכון', about: 'מערכון קומי, שנוצר כולו ב-AI.' },
-    { id: 'film-football', title: 'קיליאן אמבפה', tag: 'סרט קצר', about: 'סרט קצר על קיליאן אמבפה, שנוצר כולו ב-AI.' },
-    { id: 'film-studio', title: 'הסטודיו', tag: 'הכירו את הצוות שלי', about: 'הכירו את הצוות של הסטודיו שלי, שכולו דמויות AI.' }
+    { id: 'film-kitchen', title: 'אלמוזנינו מקררים', tag: 'מערכון', about: 'מערכון קומי שנוצר כולו ב-AI, ובנוי על קטע אמיתי מתוך "בגג של יצחקי", פרק 31.' },
+    { id: 'film-football', title: 'מונדיאל 2026', tag: 'סרט קצר', about: 'סרטון קצר על המשחק בין נבחרת צרפת לנבחרת ספרד במונדיאל 2026, והסוף שכל ישראלי היה רוצה.' },
+    { id: 'film-studio', title: 'הסטודיו', tag: 'הכירו את הצוות שלי', about: 'הכירו את הצוות של הסטודיו שלי.' }
   ],
 
   process: [

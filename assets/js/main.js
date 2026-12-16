@@ -29,6 +29,7 @@
       if (o.name) p.name = o.name;
       if (o.tag) p.tag = o.tag;
       if (o.about) p.about = o.about;
+      if (o.award) p.award = o.award;
       if (o.photos && p.photos) p.photos.forEach(function (ph, i) { if (o.photos[i]) ph.caption = o.photos[i]; });
       p.groups.forEach(function (g, gi) {
         if (g.title && L.groups[g.title]) g.title = L.groups[g.title];
@@ -336,7 +337,7 @@
     if (p.logo && STRIP[p.logo]) title.appendChild(stripImg(p.logo)); else title.textContent = p.name;
     $('#projectSub').textContent = kind === 'c' ? p.tag : T.sec[kind] + ' · ' + p.tag;
     $('#projectAbout').textContent = (p.about || '') + (p.adarena ? '\u00a0*' : '');
-    $('#projectNote').textContent = p.adarena ? '* ' + S.adarenaNote : (kind === 's' ? T.specNote : '');
+    $('#projectNote').textContent = p.adarena ? '* ' + S.adarenaNote + (p.award ? ' ' + p.award : '') : (kind === 's' ? T.specNote : '');
 
     var groups = $('#projectGroups'); groups.innerHTML = '';
     if (single) {
