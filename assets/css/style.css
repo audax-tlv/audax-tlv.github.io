@@ -555,6 +555,7 @@ a.card { color: inherit; text-decoration: none; }
 
 /* Shown over a video that did not load (video-error.js) */
 .player-frame { position: relative; }
+video:has(+ .video-error) { min-width: min(240px, 100%); min-height: 135px; }
 .video-error {
   position: absolute; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
   padding: 12px; text-align: center; background: rgba(12, 12, 11, .86); border-radius: var(--radius);

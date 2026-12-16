@@ -7,6 +7,11 @@
   var WAIT = 15000;             // ms without any new data before we call it stuck
   var notes = new Map(), timers = new WeakMap();
 
+  /* The video can still change size after the message is up (its cover picture arrives late) */
+  var sizes = window.ResizeObserver && new ResizeObserver(function (list) {
+    list.forEach(function (e) { if (notes.has(e.target)) place(e.target, notes.get(e.target)); });
+  });
+
   function ours(v) { return v && v.tagName === 'VIDEO' && v.getAttribute('aria-hidden') !== 'true'; }
   function place(v, n) {
     n.style.left = v.offsetLeft + 'px'; n.style.top = v.offsetTop + 'px';
@@ -14,7 +19,7 @@
   }
   function hide(v) {
     clearTimeout(timers.get(v));
-    if (notes.has(v)) { notes.get(v).remove(); notes.delete(v); }
+    if (notes.has(v)) { notes.get(v).remove(); notes.delete(v); if (sizes) sizes.unobserve(v); }
   }
   function show(v) {
     clearTimeout(timers.get(v));
@@ -32,6 +37,7 @@
     });
     n.appendChild(p); n.appendChild(b);
     v.after(n); notes.set(v, n); place(v, n);
+    if (sizes) sizes.observe(v);
   }
   function watch(v) {
     clearTimeout(timers.get(v));
