@@ -1,7 +1,7 @@
 /* All site content lives here. Edit texts, order and videos in this file only. */
 window.SITE = {
   /* Bump after replacing images so browsers fetch the new files instead of cached ones */
-  version: 43,
+  version: 44,
 
   /* Address of each work page: /work/<slug>/ and /en/work/<slug>/. An id without an entry here is its own slug.
      Never change a slug after it went live, people and search engines keep the link. */

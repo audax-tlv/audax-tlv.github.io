@@ -73,6 +73,15 @@ p { margin: 0; }
   border-bottom: 1px solid transparent;
 }
 .site-header.scrolled { background: rgba(12, 12, 11, 0.86); backdrop-filter: blur(12px); border-color: var(--line); }
+/* Over the hero videos (before scrolling): a dark fade behind the header and full-white links,
+   so the menu stays readable over the brightest clip (WCAG AA) */
+.site-header::before {
+  content: ''; position: absolute; inset: 0 0 -48px 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(12,12,11,.85), rgba(12,12,11,.55) 60%, rgba(12,12,11,0));
+  transition: opacity .3s;
+}
+.site-header.scrolled::before, .site-header.menu-open::before { opacity: 0; }
+.site-header:not(.scrolled) .nav a, .site-header:not(.scrolled) .lang-link { color: var(--text); text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 /* Reading progress: thin line under the header that fills while scrolling (from the right, RTL) */
 .scroll-progress { position: absolute; inset: auto 0 -1px 0; height: 2px; background: rgba(241, 238, 232, 0.1); }
 .scroll-progress span {
@@ -293,6 +302,11 @@ p { margin: 0; }
   animation: rise .45s cubic-bezier(.2,.7,.2,1);
 }
 .project-inner { padding-top: 96px; padding-bottom: 120px; position: relative; }
+/* Under the work: more work and contact, sized like on the real work pages */
+.project > .project-inner { padding-bottom: 88px; }
+.project > .section { padding-block: 72px; }
+.project > .section h2 { font-size: clamp(28px, 3.4vw, 44px); }
+.project .contact-links { margin-top: 28px; }
 .project .close { position: fixed; top: 18px; inset-inline-end: var(--gutter); }
 .close {
   z-index: 5; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line);
@@ -412,7 +426,9 @@ html[lang="he"] .eyebrow { letter-spacing: 0; }
 @media (max-width: 520px) {
   .spec-grid { grid-template-columns: repeat(2, 1fr); }
   .card { aspect-ratio: 4 / 5; }
-  .header-actions .btn-small { display: none; }
+  /* Phone: the "talk to me" button stays in the header, smaller (it was hidden, 22.12.2026) */
+  .header-actions { gap: 4px; }
+  .header-actions .btn-small { min-height: 34px; padding: 0 14px; font-size: 14px; }
   .film-grid { gap: 10px; grid-template-columns: repeat(2, 1fr); }
   .spec-grid { gap: 10px; }
 }

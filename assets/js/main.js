@@ -91,6 +91,11 @@
     return el('img', { src: R + 'media/logos/' + key + '.png?v=' + S.version, alt: LOGOS[key], class: ('logo ' + (extra || '')).trim(), width: 600, height: 144, loading: 'lazy' });
   }
   function poster(id) { return R + 'media/posters/' + id + '.webp?v=' + S.version; }
+  /* Picture shown inside the player before a video plays: horizontal videos get a horizontal frame
+     (media/posters-wide), so they open at their real shape and not as a tall picture between black bars */
+  function playerPoster(id) {
+    return meta[id] && meta[id].landscape ? R + 'media/posters-wide/' + id + '.webp?v=' + S.version : poster(id);
+  }
   function allVideos(p) { return p.groups.reduce(function (a, g) { return a.concat(g.videos); }, []); }
   function fmtDur(s) { if (!s) return ''; s = Math.round(s); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
   function plural(n) { return n === 1 ? T.one : n + T.many; }
@@ -368,7 +373,7 @@
 
     var groups = $('#projectGroups'); groups.innerHTML = '';
     if (single) {
-      var sv = el('video', { class: 'single-video', controls: '', playsinline: '', preload: 'metadata', poster: poster(vids[0].id), 'aria-label': p.name });
+      var sv = el('video', { class: 'single-video', controls: '', playsinline: '', preload: 'metadata', poster: playerPoster(vids[0].id), 'aria-label': p.name });
       sv.src = R + 'media/videos/' + vids[0].id + '.mp4';
       groups.appendChild(sv);
       if (autoplay) sv.play().catch(function () {});
@@ -384,6 +389,14 @@
       });
       /* p.photos (optional): stills such as the work seen live, shown under the videos */
       photoEls(p.photos).forEach(function (f) { groups.appendChild(f); });
+    }
+    /* More work: the next four of the same kind, like on the real work pages */
+    var list = LISTS[kind], at = list.indexOf(p), more = $('#projectMore'); more.innerHTML = '';
+    for (var i = 1; i < list.length && i <= 4; i++) {
+      var m = list[(at + i) % list.length];
+      var card = kind === 'c' ? clientCard(m, false) : specCard(m);
+      card.classList.remove('reveal');
+      more.appendChild(card);
     }
     heroVideos.forEach(function (v) { v.pause(); });
     project.hidden = false;
@@ -419,7 +432,7 @@
     if (!player.hidden && shownVideo === id) return;
     if (player.hidden) playerFocus = document.activeElement;
     shownVideo = id;
-    pv.poster = poster(id);
+    pv.poster = playerPoster(id);
     pv.src = R + 'media/videos/' + id + '.mp4';
     var cap = $('#playerCaption'); cap.innerHTML = '';
     captionNodes(id).forEach(function (n) { cap.appendChild(n); });
