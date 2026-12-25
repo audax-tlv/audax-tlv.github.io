@@ -577,3 +577,30 @@ video:has(+ .video-error) { min-width: min(240px, 100%); min-height: 135px; }
   padding: 12px; text-align: center; background: rgba(12, 12, 11, .86); border-radius: var(--radius);
 }
 .video-error p { color: var(--text); font-size: 17px; line-height: 1.4; }
+
+/* ---------- Service pages (/ai-ads/, made by tools/seo-build.js, 25.12.2026) and the footer links ---------- */
+.service .wrap { max-width: 1120px; }
+.service .section { padding-block: clamp(64px, 8vw, 104px); }
+.service .section:not(.contact) h2 { font-size: clamp(28px, 3.4vw, 44px); }
+.service .client-grid { margin-top: 36px; }
+.svc-hero { min-height: min(78svh, 760px); }
+.svc-hero .hero-wall { grid-auto-rows: 100%; }
+.svc-hero .tile { cursor: default; }
+.svc-hero .tile:hover video { transform: none; }
+.svc-hero .hero-shade { background: linear-gradient(to top, rgba(12,12,11,1) 0%, rgba(12,12,11,.8) 30%, rgba(12,12,11,.5) 62%, rgba(12,12,11,.5) 100%); }
+.svc-hero .hero-copy h1 { font-size: clamp(48px, 8vw, 112px); margin-top: 0; }
+.svc-hero .hero-pause { inset-inline-start: auto; inset-inline-end: var(--gutter); }
+.svc-faq { margin-top: 36px; border-top: 1px solid var(--line); }
+.svc-faq details { border-bottom: 1px solid var(--line); }
+.svc-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 20px 0; font-size: 18px; font-weight: 500; }
+.svc-faq summary::-webkit-details-marker { display: none; }
+.svc-faq summary::after { content: '+'; color: var(--gold); font-size: 24px; font-weight: 300; line-height: 1; }
+.svc-faq details[open] summary::after { content: '−'; }
+.svc-faq summary:hover { color: var(--gold); }
+.svc-faq p { padding: 0 0 22px; color: #cfcac1; max-width: 56ch; }
+.svc-note { margin-top: 20px; color: var(--muted); font-size: 14px; }
+.svc-all { display: inline-block; margin-top: 20px; padding-block: 10px; text-decoration: none; font-weight: 500; }
+.svc-all:hover { color: var(--gold); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+@media (max-width: 860px) { .svc-hero .hero-wall .tile:nth-child(n+4) { display: none; } }
+@media (max-width: 520px) { .footer-inner { padding-bottom: 88px; } }
